@@ -1,0 +1,222 @@
+{
+  "slug": "open-source-mdm-rmm-remote-and-vault-guide-2026",
+  "title": "2026 活跃开源终端管理、远程桌面、零信任与密码库指南",
+  "subtitle": "完整收录 27 个经核对近期活跃的 GitHub 开源仓库，逐一列明原始许可协议、星标数、最近更新日期、协议差异及自建服务器真实隐性成本。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅供技术选型与采购预算参考。文中所有仓库名、星标数、原始许可协议、最近提交日期（pushedAt）与 GitHub 链接均为 2026-12-25 核对时的 FleetCormorant 资料库快照。开源软件免收许可费，并不代表总持有成本为零、没有安全风险或自动满足监管要求。本文不构成网络安全审计、合规认证、渗透测试或法律意见。在修改源码、重新打包分发或面向外部客户搭建托管服务前，请咨询合格法律顾问审查 AGPL-3.0、GPL-2.0、GPL-3.0 或 MPL-2.0 义务。",
+  "sections": [
+    {
+      "heading": "核心总览：27 个已核对活跃开源仓库分布",
+      "paragraphs": [
+        "IT 团队在评估终端管理、远程运维、远程桌面、零信任接入或团队密码库的年度续费账单时，常会问两个现实问题：现在还有哪些开源项目在持续维护？自己架设服务器到底能不能比买云端订阅省钱？",
+        "本指南整理截至 2026-12-25 全部 27 个已核对活跃的 GitHub 开源仓库，逐项列明仓库全名、原始许可协议、星标数、最近推送日期与官方 GitHub 地址。其中 25 个仓库在 2026 年 12 月仍有代码更新，1 个更新于 2026 年 11 月（MicroMDM），1 个更新于 2026 年 2 月（Remmina），均为活跃项目而非停更多年的废弃版本。",
+        "按业务分类看：终端设备管理（MDM / UEM）6 个、远程运维与补丁（RMM & Patching）2 个、远程桌面支持 7 个、零信任接入 8 个、团队密码管理 4 个。按原始许可协议统计：宽松协议略占多数（Apache-2.0 共 10 个、MIT 共 3 个、BSD-3-Clause 共 2 个，合计 15 个）；强弱著佐权协议占 12 个（AGPL-3.0 共 6 个、GPL-2.0 共 3 个、GPL-3.0 共 2 个、MPL-2.0 共 1 个）。"
+      ],
+      "bullets": [
+        "终端设备管理（6 个）：覆盖终端状态查询（osquery、Fleet OSS）、苹果 MDM 协议服务（MicroMDM、NanoMDM）、Linux 统一身份与策略（FreeIPA）及安卓设备管理（Headwind MDM OSS）。",
+        "远程运维与补丁（2 个）：MeshCentral 提供网页端远程电脑管理，Velociraptor 专攻终端状态监测与安全取证采集。",
+        "远程桌面支持（7 个）：涵盖跨平台中继桌面（RustDesk）、低延迟推流（Sunshine）、浏览器网关与网页端（Apache Guacamole、noVNC、KasmVNC）、Linux 远程桌面服务（xrdp）和桌面客户端（Remmina）。",
+        "零信任接入（8 个）：涵盖 WireGuard 组网服务端与客户端（Headscale、Tailscale OSS、NetBird OSS、Firezone OSS）、身份代理（Pomerium OSS、Teleport OSS）、传统 TLS VPN（OpenVPN）及可编程网络工具包（OpenZiti）。",
+        "团队密码管理（4 个）：涵盖轻量 Rust 版 Bitwarden 兼容服务端（Vaultwarden）、官方 Bitwarden 服务端、本地优先加密库（KeePassXC）及零知识团队服务端（Psono Server）。"
+      ]
+    },
+    {
+      "heading": "怎么正确看待星标数、最近更新与开源商业双版本",
+      "paragraphs": [
+        "星标数和推送日期说明项目有人维护，但并不直接代表适合你的使用环境。像 NanoMDM 这样专注苹果 MDM 协议的精简服务（755 星标，2026-12-22 更新）原本就是给工程团队做二次开发用的，而面向大量个人与 IT 支持人员的 RustDesk（137,442 星标，2026-12-24 更新）星标自然高出很多。",
+        "同时要注意区分纯社区项目和带付费版本的商业开源项目。下表中的 Fleet OSS、RustDesk、NetBird OSS、Teleport OSS、Firezone OSS、Pomerium OSS、Bitwarden Server 和 Headwind MDM OSS 都有对应的付费商业版，通常把单点登录（SSO）、审计日志、托管中继或专属技术支持放在付费版里。选型前务必查清自己需要的功能到底在免费开源代码里，还是需要另外付费。"
+      ]
+    },
+    {
+      "heading": "1. 终端设备管理（MDM / UEM）开源仓库（6 个）",
+      "paragraphs": [
+        "在五大分类里，自建 MDM 的日常维护门槛最高，因为不同操作系统都有外部证书与注册要求。使用 MicroMDM 或 NanoMDM 管理苹果电脑和手机时，必须定期续期 APNs 推送证书并配置 Apple Business Manager；Headwind MDM OSS 管理安卓设备时要提前规划安装包签名与设备管理员注册方式；管理 Linux 服务器或办公机时，团队往往用 FreeIPA 配合 osquery 或 Fleet OSS 来完成账号、策略与状态核查。"
+      ],
+      "table": {
+        "headers": ["名称", "GitHub 仓库", "原始协议", "星标数", "最近更新", "仓库链接与核心用途"],
+        "rows": [
+          ["osquery", "osquery/osquery", "Apache-2.0", "23,912", "2026-12-24", "https://github.com/osquery/osquery — 使用 SQL 查询操作系统与终端状态的采集代理。"],
+          ["Fleet OSS", "fleetdm/fleet", "MIT", "7,434", "2026-12-25", "https://github.com/fleetdm/fleet — 基于 osquery 的跨平台（macOS/Windows/Linux）设备管理平台。"],
+          ["MicroMDM", "micromdm/micromdm", "MIT", "2,718", "2026-11-16", "https://github.com/micromdm/micromdm — Go 语言编写的无界面苹果 MDM 服务端。"],
+          ["FreeIPA", "freeipa/freeipa", "GPL-3.0", "1,311", "2026-12-17", "https://github.com/freeipa/freeipa — 面向 Linux 的统一身份、LDAP、Kerberos 与策略套件。"],
+          ["NanoMDM", "micromdm/nanomdm", "MIT", "755", "2026-12-22", "https://github.com/micromdm/nanomdm — Go 语言实现的极简苹果 MDM 协议服务端。"],
+          ["Headwind MDM OSS", "h-mdm/hmdm-server", "Apache-2.0", "586", "2026-12-22", "https://github.com/h-mdm/hmdm-server — 可自建的安卓 MDM 服务端与网页控制台。"]
+        ]
+      }
+    },
+    {
+      "heading": "2. 远程运维与补丁（RMM & Patching）开源仓库（2 个）",
+      "paragraphs": [
+        "纯 RMM 与补丁分类下只有 2 个已核对活跃仓库，这反映了现实情况：像 Syncro 或 Gorelo 这样的商业套件把工单、账单、脚本库与第三方软件补丁目录打包在一起，单靠开源很难直接替代全部功能。MeshCentral（Apache-2.0）适合做网页端远程桌面、命令行与设备管理；Velociraptor（AGPL-3.0）侧重终端状态监测、实时查询与安全取证数据收集。如果打算替代商业运维平台，仍需要另外搭配补丁分发和告警通知工具。"
+      ],
+      "table": {
+        "headers": ["名称", "GitHub 仓库", "原始协议", "星标数", "最近更新", "仓库链接与核心用途"],
+        "rows": [
+          ["MeshCentral", "Ylianst/MeshCentral", "Apache-2.0", "7,966", "2026-12-23", "https://github.com/Ylianst/MeshCentral — 功能完整的网页端远程电脑管理与 RMM 服务端。"],
+          ["Velociraptor", "Velocidex/velociraptor", "AGPL-3.0", "4,645", "2026-12-24", "https://github.com/Velocidex/velociraptor — 终端可视监测与数字取证数据采集工具。"]
+        ]
+      }
+    },
+    {
+      "heading": "3. 远程桌面支持（Remote Support）开源仓库（7 个）",
+      "paragraphs": [
+        "远程支持是开源热度最高的分类，RustDesk 以 137,442 星标领先。说明一处资料库原样记录的差异：Sunshine 的仓库标识为 `LizardByte/Sunshine`，资料库记录的 GitHub 地址为 `https://github.com/SunshineStream/Sunshine`，本文按核对快照如实保留。实际选型可按网络方式决定：需要自建中继做跨平台协助时选 RustDesk；不想在员工电脑装客户端、想走浏览器直连 RDP/VNC/SSH 时选 Apache Guacamole；给容器或实验环境配网页桌面时看 noVNC 与 KasmVNC；需要 Linux 原生 RDP 登录时选 xrdp；追求高帧率低延迟画面传输时选 Sunshine；工程师自己的 Linux 桌面客户端可选 Remmina。"
+      ],
+      "table": {
+        "headers": ["名称", "GitHub 仓库", "原始协议", "星标数", "最近更新", "仓库链接与核心用途"],
+        "rows": [
+          ["RustDesk", "rustdesk/rustdesk", "AGPL-3.0", "137,442", "2026-12-24", "https://github.com/rustdesk/rustdesk — 支持自建中继服务器的跨平台远程桌面软件。"],
+          ["Sunshine", "LizardByte/Sunshine", "GPL-3.0", "45,403", "2026-12-25", "https://github.com/SunshineStream/Sunshine — 自建低延迟远程桌面与实时画面传输服务端。"],
+          ["noVNC", "novnc/noVNC", "MPL-2.0", "14,314", "2026-12-16", "https://github.com/novnc/noVNC — 基于浏览器的 HTML5 VNC 客户端库与网页应用。"],
+          ["xrdp", "neutrinolabs/xrdp", "Apache-2.0", "6,816", "2026-12-24", "https://github.com/neutrinolabs/xrdp — 为 Linux 桌面提供图形化 RDP 登录的服务端。"],
+          ["KasmVNC", "kasmtech/KasmVNC", "GPL-2.0", "5,435", "2026-12-20", "https://github.com/kasmtech/KasmVNC — 面向高性能网页桌面的现代 VNC 服务端。"],
+          ["Apache Guacamole", "apache/guacamole-server", "Apache-2.0", "4,092", "2026-12-15", "https://github.com/apache/guacamole-server — 免客户端浏览器网关，支持 VNC、RDP 与 SSH。"],
+          ["Remmina", "FreeRDP/Remmina", "GPL-2.0", "2,596", "2026-02-08", "https://github.com/FreeRDP/Remmina — Linux 下支持 RDP、VNC、SSH 与 SPICE 的远程客户端。"]
+        ]
+      }
+    },
+    {
+      "heading": "4. 零信任接入（Zero-Trust Access）开源仓库（8 个）",
+      "paragraphs": [
+        "开源零信任工具给技术团队提供了很强的自主权，尤其 WireGuard 协议占用资源少、易于对接现有账号系统。Headscale 实现了可自建的 Tailscale 兼容管理服务器（47,317 星标，BSD-3-Clause），可以直接配合开源的 Tailscale 客户端（41,596 星标，BSD-3-Clause）使用。NetBird OSS 与 Firezone OSS 都提供完整的自建零信任接入方案，区别之一在于许可协议（AGPL-3.0 对比 Apache-2.0）。Teleport OSS 适合带会话记录的 SSH、Kubernetes 与数据库访问；Pomerium OSS 适合基于身份的反向代理；OpenVPN 适合防火墙限制 WireGuard UDP 的传统网络环境；OpenZiti 则面向希望把零信任网络能力直接放进应用软件里的开发团队。"
+      ],
+      "table": {
+        "headers": ["名称", "GitHub 仓库", "原始协议", "星标数", "最近更新", "仓库链接与核心用途"],
+        "rows": [
+          ["Headscale", "juanfont/headscale", "BSD-3-Clause", "47,317", "2026-12-24", "https://github.com/juanfont/headscale — Tailscale 管理服务器的可自建开源实现。"],
+          ["Tailscale OSS", "tailscale/tailscale", "BSD-3-Clause", "41,596", "2026-12-23", "https://github.com/tailscale/tailscale — 开源 WireGuard 客户端与组网引擎。"],
+          ["NetBird OSS", "netbirdio/netbird", "AGPL-3.0", "32,070", "2026-12-24", "https://github.com/netbirdio/netbird — 基于 WireGuard 的开源零信任组网与权限平台。"],
+          ["Teleport OSS", "gravitational/teleport", "AGPL-3.0", "21,224", "2026-12-11", "https://github.com/gravitational/teleport — 面向 SSH、K8s 与数据库的开源零信任接入工具。"],
+          ["OpenVPN", "OpenVPN/openvpn", "Apache-2.0", "15,030", "2026-12-24", "https://github.com/OpenVPN/openvpn — 部署广泛的开源 TLS/SSL VPN 服务端与客户端。"],
+          ["Firezone OSS", "firezone/firezone", "Apache-2.0", "9,229", "2026-12-24", "https://github.com/firezone/firezone — 使用 WireGuard 与 Rust 构建的开源零信任远程接入平台。"],
+          ["Pomerium OSS", "pomerium/pomerium", "Apache-2.0", "5,153", "2026-12-25", "https://github.com/pomerium/pomerium — 基于身份校验的开源零信任接入代理。"],
+          ["OpenZiti", "openziti/ziti", "Apache-2.0", "4,587", "2026-12-24", "https://github.com/openziti/ziti — 可编程的开源零信任叠加网络 SDK 与组网架构。"]
+        ]
+      }
+    },
+    {
+      "heading": "5. 团队密码管理（Password Managers）开源仓库（4 个）",
+      "paragraphs": [
+        "密码库是大家最先想到自建的一类工具，但一旦备份失效或证书出错，影响范围也最大。Vaultwarden（73,255 星标，AGPL-3.0）用 Rust 实现了兼容 Bitwarden 接口的轻量服务端，内存占用低，深受小团队欢迎。Bitwarden Server（20,912 星标，AGPL-3.0）是官方服务端仓库，适合希望严格跟随官方版本、日后便于迁回 Bitwarden 商业订阅的团队。KeePassXC（30,845 星标，GPL-2.0）无需中心服务器，依赖本地加密文件保存密码，单人或离线环境很安全，但多人协作及离职收权较麻烦。Psono Server（115 星标，Apache-2.0）是这 4 个仓库里唯一采用宽松 Apache-2.0 协议的团队密码库后端。"
+      ],
+      "table": {
+        "headers": ["名称", "GitHub 仓库", "原始协议", "星标数", "最近更新", "仓库链接与核心用途"],
+        "rows": [
+          ["Vaultwarden", "dani-garcia/vaultwarden", "AGPL-3.0", "73,255", "2026-12-24", "https://github.com/dani-garcia/vaultwarden — 兼容 Bitwarden 的轻量 Rust 自建密码库服务端。"],
+          ["KeePassXC", "keepassxreboot/keepassxc", "GPL-2.0", "30,845", "2026-12-23", "https://github.com/keepassxreboot/keepassxc — 采用 KeePass 格式的跨平台本地加密密码工具。"],
+          ["Bitwarden Server", "bitwarden/server", "AGPL-3.0", "20,912", "2026-12-24", "https://github.com/bitwarden/server — 官方开源 Bitwarden 自建服务端仓库。"],
+          ["Psono Server", "psono/psono-server", "Apache-2.0", "115", "2026-12-18", "https://github.com/psono/psono-server — 零知识加密的开源团队密码库服务端。"]
+        ]
+      }
+    },
+    {
+      "heading": "开源许可协议取舍：AGPL-3.0 与 GPL / MPL-2.0 / 宽松协议对比",
+      "paragraphs": [
+        "如果是公司内部自用，直接部署未修改的原版服务给自家员工使用，清单里的 7 种许可协议通常都不收取软件授权费。真正需要注意法律边界的，是以下三种情况：运维服务商（MSP）改完源码后对外提供收费托管、企业把开源代码放进自家商业客户端里分发，或者对项目进行了二次定制并计划闭源。",
+        "在把任何强著佐权协议项目纳入商业产品前，务必请合格法律顾问审查条款。下表汇总本次 27 个仓库涉及的全部 7 种原始协议。"
+      ],
+      "table": {
+        "headers": ["原始协议（仓库数）", "对应仓库举例", "内部原版自用", "修改后对外提供托管 / 分发", "选型与法律核查要点"],
+        "rows": [
+          ["Apache-2.0 (10)", "osquery、Headwind MDM OSS、MeshCentral、xrdp、Apache Guacamole、OpenVPN、Firezone OSS、Pomerium OSS、OpenZiti、Psono Server", "允许，免授权费。", "可修改后闭源商用或对外托管，保留声明与版权说明即可。", "含明确专利授权条款，商业产品与服务商集成最友好。"],
+          ["MIT (3)", "Fleet OSS、MicroMDM、NanoMDM", "允许，免授权费。", "可修改、分发或对外商用，保留原作者声明即可。", "条文简短灵活，但没有像 Apache-2.0 那样单列专利授权条款。"],
+          ["BSD-3-Clause (2)", "Headscale、Tailscale OSS", "允许，免授权费。", "可修改、分发或对外商用，不得借原作者名义做推广宣传或暗示其认可。", "常见于网络与管理服务核心组件。"],
+          ["MPL-2.0 (1)", "noVNC", "允许，免授权费。", "文件级弱约束：改动的 MPL 文件须保持开源，独立新增文件可闭源。", "适合把网页 VNC 集成到商业管理界面中。"],
+          ["GPL-2.0 (3)", "KasmVNC、Remmina、KeePassXC", "允许内部使用。", "分发修改版二进制须开放对应源码；仅网络部署而不分发时与 AGPL 有别。", "需核实具体条款版本，避免直接链接进闭源桌面软件。"],
+          ["GPL-3.0 (2)", "FreeIPA、Sunshine", "允许内部使用。", "分发时须遵守强著佐权及专利相关条款。", "内部部署 Linux 身份或工作站很常见，二次分发前须审阅。"],
+          ["AGPL-3.0 (6)", "RustDesk、Velociraptor、NetBird OSS、Teleport OSS、Vaultwarden、Bitwarden Server", "内部原版自用通常可行。", "网络触发条款：只要修改后通过网络对外提供服务，通常须向使用者提供对应源码。", "若计划贴牌、二开或做收费托管服务，务必提前做法律审查或改购官方商业授权。"]
+        ]
+      }
+    },
+    {
+      "heading": "自建服务器真实隐性成本与商业订阅盈亏测算框架",
+      "paragraphs": [
+        "开源许可费为 0 美元，很容易让人在预算表里直接填上“每年 0 元”。但半年之后团队往往会发现，原本付给云厂商的费用变成了实实在在的云主机账单、证书与备份开销，以及每周甚至周末突发的漏洞修补工时。",
+        "为了不编造任何未经核实的云厂商报价，下表不写死虚拟主机单价，而是给出完整的成本构成清单与盈亏公式：记年度基础设施与备份/邮件支出为 I，年度运维和打补丁总工时为 H，内部综合人力时薪为 R，只有当 (I + H × R) 低于商业订阅年费时，自建才在账面上划算。表中同时列出 FleetCormorant 已核对的 2026 商业参考价格作为真实对比基准。"
+      ],
+      "table": {
+        "headers": ["自建隐性成本项", "真正花钱或花时间的地方", "忽略该项的常见后果", "已核对 2026 商业参考价"],
+        "rows": [
+          ["云服务器（VPS）与流量带宽", "独立虚拟机、公网 IPv4、中继流量（RustDesk、MeshCentral、Guacamole、WireGuard 中继耗带宽明显）。", "低配单机在远程办公高峰掉线，视频与桌面操作明显卡顿。", "RustDesk Pro Basic：年付 $286.56/年（$23.88/月，含 10 用户与 100 台设备）。"],
+          ["TLS 证书、域名与发信服务", "自动续签证书、反向代理配置、域名解析、苹果 APNs 证书续期及邀请/验证码邮件中继。", "TLS 或 APNs 证书过期后，全公司设备一夜之间无法连接或失联。", "Headwind MDM 云版：$19/台/年（50 台 $950/年），买断自建商业版 $2,990。"],
+          ["异地加密备份与恢复演练", "数据库与密钥定时加密备份、独立对象存储、留存策略以及每季度真机恢复演练。", "Vaultwarden 或 Bitwarden 数据库损坏且没有可用备份，全公司凭据永久丢失。", "Bitwarden Teams：10 人 $480/年，50 人 $2,400/年，100 人 $4,800/年。"],
+          ["系统、容器与软件修补工时（H × R）", "Linux/Docker 定期升级、跨版本迁移、防火墙规则维护、对接单点登录与紧急高危漏洞修补。", "公网暴露的 VPN、远程桌面网关或密码库长期漏打补丁，反而带来严重入侵风险。", "Firezone Team：50 人 $2,502/年，100 人 $5,004/年；Twingate Teams：50 人 $3,000/年。"],
+          ["高可用、监控告警与人员替补", "拨测告警、日志留存、备机切换，以及唯一管理员休假或离职时的交接文档。", "全公司只剩一个人掌握主密钥和恢复步骤，出故障时无人能救场。", "1Password Business：50 人 $5,394/年；Tailscale 全员 Standard：50 人 $4,800/年；Fleet Premium：50 台 $4,200/年。"]
+        ]
+      }
+    },
+    {
+      "heading": "不同规模团队的盈亏直觉与实施建议",
+      "paragraphs": [
+        "哪怕不猜测外部云主机单价，把上面已核对的商业价格摆在一起，结论也很清楚：",
+        "10 人团队阶段：Bitwarden Teams 仅 480.00 美元/年，Zoho Vault Standard 仅 108.00 美元/年，Cloudflare Zero Trust 为 0.00 美元/年，Firezone Team 为 500.40 美元/年（官网直算 500.00 美元/年），RustDesk Pro Basic（含 10 名登录用户、100 台设备）为 286.56 美元/年。只要每个月花 1 到 2 个小时做升级、备份检查和排错，折算人力成本往往已经超过全年 SaaS 订阅费。这个阶段选择自建，通常只出于数据必须留在自有服务器、离线实验环境，或团队本来就在维护一批加固过的 Linux 服务器。",
+        "100 到 250 人阶段：账面格局会明显反转。100 人规模下，Bitwarden Teams 升至 4,800.00 美元/年，Firezone Team 升至 5,004.00 美元/年，Tailscale Standard 全员升至 9,600.00 美元/年，1Password Business 升至 10,788.00 美元/年；到了 250 人规模，这四项分别达到 12,000.00、12,510.00、24,000.00 与 26,970.00 美元/年。如果公司本身已有专职 Linux 或运维工程师，这些预算足以覆盖双节点冗余主机、异地备份和规律性维护。"
+      ],
+      "bullets": [
+        "人数少且无专职 Linux 运维时，优先考虑商业云端或免费入门额度。",
+        "先在非关键业务做小范围试用，确认备份能真正恢复、升级失败能回滚，再迁入正式密码或远程支持。",
+        "至少让两名同事共同掌握备份解密密钥、证书续期账户和恢复操作步骤，避免单人风险。",
+        "需要单点登录和审计日志时，对比自建开发投入与现成低价商业授权：例如 RustDesk Pro Basic（286.56 美元/年）或 Headwind MDM 买断商业版（2,990 美元一次性）。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "本指南收录的 27 个开源仓库是否都在近期保持活跃？",
+      "a": "在 2026-12-25 的核对快照中，25 个仓库在 2026 年 12 月有代码推送，MicroMDM 最近更新于 2026-11-16，Remmina 最近更新于 2026-02-08。部署到公网服务器前，仍建议亲自查看近期的漏洞公告、问题反馈和发版频率。"
+    },
+    {
+      "q": "AGPL-3.0 会阻止公司内部免费自建 RustDesk、Vaultwarden 或 NetBird OSS 吗？",
+      "a": "一般不会。公司内部原样部署给自家员工使用，通常不需要支付授权费。真正需要注意法律义务的是修改源码后通过网络向外部用户提供服务、贴牌分发或整合进收费商业产品，这类场景应先请律师评估。"
+    },
+    {
+      "q": "Vaultwarden 和官方 Bitwarden Server 该怎么选？",
+      "a": "Vaultwarden（73,255 星标，AGPL-3.0）用 Rust 编写，省内存、部署轻便，且兼容 Bitwarden 客户端。Bitwarden Server（20,912 星标，AGPL-3.0）是官方服务端仓库，适合希望与官方架构保持一致、日后便于迁回 Bitwarden Teams（4 美元/人/月）或 Enterprise（6 美元/人/月）的团队。"
+    },
+    {
+      "q": "自建 Headscale 能不能无痛平替 Tailscale 云端版？",
+      "a": "Headscale（47,317 星标，BSD-3-Clause）可以配合开源 Tailscale 客户端（41,596 星标，BSD-3-Clause）工作，但你需要自己维护管理服务器、TLS 证书、账号对接、访问规则文件、中继节点和故障告警，运维负担比云端订阅高很多。"
+    },
+    {
+      "q": "自建 MicroMDM 或 NanoMDM 会比采购 Jamf、SimpleMDM 省心吗？",
+      "a": "不会。它们省去了按台订阅费且灵活度高，但都属于无界面 Go 协议服务端，需要团队自己管理苹果推送证书、反向代理、设备注册配置以及后台操作工具。"
+    },
+    {
+      "q": "为什么 RMM 与补丁分类下只有 2 个开源仓库？",
+      "a": "资料库只收录经核对确属活跃的项目，不会为了凑数收录多年停更的旧仓库。MeshCentral（Apache-2.0）可承担基础远程管理，Velociraptor（AGPL-3.0）专注监测与取证；若需完整第三方软件补丁目录和工单系统，仍常需另配工具或直接采购商业运维套件。"
+    },
+    {
+      "q": "自己搭建开源服务器，是不是就一定更安全或更容易通过合规审查？",
+      "a": "不一定。自建提高了数据留存位置的自主权，但也把打补丁、证书加固、权限管理、备份恢复和应急响应的责任全部转回自己身上。本文仅作选型参考，不构成网络安全审计、合规认证或法律意见。"
+    }
+  ],
+  "sources": [
+    { "label": "osquery (osquery/osquery)", "url": "https://github.com/osquery/osquery" },
+    { "label": "Fleet OSS (fleetdm/fleet)", "url": "https://github.com/fleetdm/fleet" },
+    { "label": "MicroMDM (micromdm/micromdm)", "url": "https://github.com/micromdm/micromdm" },
+    { "label": "FreeIPA (freeipa/freeipa)", "url": "https://github.com/freeipa/freeipa" },
+    { "label": "NanoMDM (micromdm/nanomdm)", "url": "https://github.com/micromdm/nanomdm" },
+    { "label": "Headwind MDM OSS (h-mdm/hmdm-server)", "url": "https://github.com/h-mdm/hmdm-server" },
+    { "label": "MeshCentral (Ylianst/MeshCentral)", "url": "https://github.com/Ylianst/MeshCentral" },
+    { "label": "Velociraptor (Velocidex/velociraptor)", "url": "https://github.com/Velocidex/velociraptor" },
+    { "label": "RustDesk (rustdesk/rustdesk)", "url": "https://github.com/rustdesk/rustdesk" },
+    { "label": "Sunshine (LizardByte/Sunshine)", "url": "https://github.com/SunshineStream/Sunshine" },
+    { "label": "noVNC (novnc/noVNC)", "url": "https://github.com/novnc/noVNC" },
+    { "label": "xrdp (neutrinolabs/xrdp)", "url": "https://github.com/neutrinolabs/xrdp" },
+    { "label": "KasmVNC (kasmtech/KasmVNC)", "url": "https://github.com/kasmtech/KasmVNC" },
+    { "label": "Apache Guacamole (apache/guacamole-server)", "url": "https://github.com/apache/guacamole-server" },
+    { "label": "Remmina (FreeRDP/Remmina)", "url": "https://github.com/FreeRDP/Remmina" },
+    { "label": "Headscale (juanfont/headscale)", "url": "https://github.com/juanfont/headscale" },
+    { "label": "Tailscale OSS (tailscale/tailscale)", "url": "https://github.com/tailscale/tailscale" },
+    { "label": "NetBird OSS (netbirdio/netbird)", "url": "https://github.com/netbirdio/netbird" },
+    { "label": "Teleport OSS (gravitational/teleport)", "url": "https://github.com/gravitational/teleport" },
+    { "label": "OpenVPN (OpenVPN/openvpn)", "url": "https://github.com/OpenVPN/openvpn" },
+    { "label": "Firezone OSS (firezone/firezone)", "url": "https://github.com/firezone/firezone" },
+    { "label": "Pomerium OSS (pomerium/pomerium)", "url": "https://github.com/pomerium/pomerium" },
+    { "label": "OpenZiti (openziti/ziti)", "url": "https://github.com/openziti/ziti" },
+    { "label": "Vaultwarden (dani-garcia/vaultwarden)", "url": "https://github.com/dani-garcia/vaultwarden" },
+    { "label": "KeePassXC (keepassxreboot/keepassxc)", "url": "https://github.com/keepassxreboot/keepassxc" },
+    { "label": "Bitwarden Server (bitwarden/server)", "url": "https://github.com/bitwarden/server" },
+    { "label": "Psono Server (psono/psono-server)", "url": "https://github.com/psono/psono-server" }
+  ]
+}

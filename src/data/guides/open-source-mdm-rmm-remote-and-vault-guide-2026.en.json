@@ -1,0 +1,222 @@
+{
+  "slug": "open-source-mdm-rmm-remote-and-vault-guide-2026",
+  "title": "Open-Source MDM, RMM, Remote Desktop & Vault Alternatives (2026)",
+  "subtitle": "All 27 verified active GitHub repositories across MDM/UEM, RMM/patching, remote support, zero-trust access, and password vaults—with exact licenses, star counts, push dates, license trade-offs, and realistic self-hosting cost caveats.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational procurement and technical reference only. All repository names, star counts, raw license identifiers, last push dates, and GitHub URLs reflect the verified 2026-12-25 FleetCormorant catalog snapshot. Open-source status ($0 license fee) does not imply zero total cost of ownership, zero security risk, or regulatory compliance. This guide is not a cybersecurity audit, compliance certification, penetration test, or legal licensing opinion—have qualified counsel review AGPL-3.0, GPL-2.0, GPL-3.0, or MPL-2.0 obligations before modifying, redistributing, or embedding any project inside commercial services.",
+  "sections": [
+    {
+      "heading": "Executive Summary: The 27 Verified Active Open-Source Repositories",
+      "paragraphs": [
+        "IT teams evaluating commercial MDM, RMM, remote desktop, ZTNA, or password-vault renewals often ask a practical question: which open-source projects are still actively maintained right now, and when does self-hosting actually beat SaaS on total cost?",
+        "This guide documents all 27 verified active open-source repositories in the FleetCormorant catalog as of 2026-12-25. Every single entry includes its exact GitHub repository identifier, raw license string, exact star count, last `pushedAt` date, and official GitHub URL. Almost the entire list saw pushes in December 2026 (25 of 27 repositories), one pushed in November 2026 (MicroMDM), and one pushed in February 2026 (Remmina)—confirming live maintenance rather than abandoned forks.",
+        "By category, the 27 repositories split into 6 MDM/UEM projects, 2 RMM & Patching projects, 7 Remote Support projects, 8 Zero-Trust Access projects, and 4 Password Manager projects. By raw license, permissive licenses lead slightly (10 Apache-2.0, 3 MIT, 2 BSD-3-Clause = 15 total), while copyleft and weak-copyleft licenses make up the remaining 12 (6 AGPL-3.0, 3 GPL-2.0, 2 GPL-3.0, 1 MPL-2.0)."
+      ],
+      "bullets": [
+        "MDM / UEM (6 repos): Strong coverage for endpoint telemetry (osquery, Fleet OSS), Apple MDM protocol engines (MicroMDM, NanoMDM), Linux identity/policy (FreeIPA), and Android kiosk/device fleets (Headwind MDM OSS).",
+        "RMM & Patching (2 repos): Full browser-based remote management via MeshCentral, plus deep endpoint visibility and DFIR collection via Velociraptor.",
+        "Remote Support (7 repos): Cross-platform relay desktop (RustDesk), ultra-low-latency streaming (Sunshine), browser gateways/clients (Apache Guacamole, noVNC, KasmVNC), Linux RDP (xrdp), and desktop client (Remmina).",
+        "Zero-Trust Access (8 repos): Self-hosted WireGuard mesh servers/clients (Headscale, Tailscale OSS, NetBird OSS, Firezone OSS), identity proxies (Pomerium OSS, Teleport OSS), classic TLS VPN (OpenVPN), and programmable overlay SDK (OpenZiti).",
+        "Password Managers (4 repos): Lightweight Bitwarden-compatible Rust server (Vaultwarden), official Bitwarden backend (Bitwarden Server), local-first encrypted vaults (KeePassXC), and zero-knowledge team backend (Psono Server)."
+      ]
+    },
+    {
+      "heading": "How to Interpret Stars, Push Dates, and Open-Core Boundaries",
+      "paragraphs": [
+        "GitHub stars and recent push dates prove momentum, not production readiness for every environment. A specialist Apple MDM protocol daemon like NanoMDM (755 stars, pushed 2026-12-22) is intentionally minimal and actively used by engineers who build custom workflows on top of it, whereas a broader desktop tool like RustDesk (137,442 stars, pushed 2026-12-24) draws massive consumer and MSP audiences alike.",
+        "Also distinguish pure community projects from open-core products. Several repositories below—such as Fleet OSS, RustDesk, NetBird OSS, Teleport OSS, Firezone OSS, Pomerium OSS, Bitwarden Server, and Headwind MDM OSS—share codebases or ecosystems with paid commercial editions that bundle SSO, audit logs, managed relays, or dedicated support SLAs. Always confirm which exact security features live in the open-source tree versus paid commercial licenses before sizing an internal deployment."
+      ]
+    },
+    {
+      "heading": "1. MDM / UEM Open-Source Repositories (6 Active Projects)",
+      "paragraphs": [
+        "Self-hosted MDM is the hardest category to operate solo because vendor ecosystems impose external certificate and enrollment requirements. Apple fleets managed through MicroMDM or NanoMDM require ongoing APNs push certificate renewals and Apple Business Manager setup; Android fleets on Headwind MDM OSS benefit from disciplined APK signing and device-owner provisioning; Linux fleets often pair FreeIPA (identity, LDAP, Kerberos, policy) with osquery or Fleet OSS rather than expecting Windows/macOS-style MDM."
+      ],
+      "table": {
+        "headers": ["Name", "GitHub Repo", "Raw License", "Stars", "Last Push", "GitHub URL & Primary Role"],
+        "rows": [
+          ["osquery", "osquery/osquery", "Apache-2.0", "23,912", "2026-12-24", "https://github.com/osquery/osquery — SQL-powered OS instrumentation and endpoint analytics agent."],
+          ["Fleet OSS", "fleetdm/fleet", "MIT", "7,434", "2026-12-25", "https://github.com/fleetdm/fleet — Open-source device management platform built on osquery for macOS, Windows, and Linux."],
+          ["MicroMDM", "micromdm/micromdm", "MIT", "2,718", "2026-11-16", "https://github.com/micromdm/micromdm — Open-source headless Apple MDM server built in Go."],
+          ["FreeIPA", "freeipa/freeipa", "GPL-3.0", "1,311", "2026-12-17", "https://github.com/freeipa/freeipa — Open-source integrated Linux identity, LDAP, Kerberos, and policy suite."],
+          ["NanoMDM", "micromdm/nanomdm", "MIT", "755", "2026-12-22", "https://github.com/micromdm/nanomdm — Minimalist open-source Apple MDM protocol server in Go."],
+          ["Headwind MDM OSS", "h-mdm/hmdm-server", "Apache-2.0", "586", "2026-12-22", "https://github.com/h-mdm/hmdm-server — Open-source self-hosted Android MDM server and web console."]
+        ]
+      }
+    },
+    {
+      "heading": "2. RMM & Patching Open-Source Repositories (2 Active Projects)",
+      "paragraphs": [
+        "Only two verified active repositories sit in FleetCormorant's pure RMM & Patching bucket, which reflects reality: turnkey commercial PSA+RMM suites (like Syncro or Gorelo) pack ticketing, billing, script libraries, and third-party patch catalogs that are costly to assemble from scratch. MeshCentral covers full web-based remote management, terminal access, and desktop control under Apache-2.0; Velociraptor focuses on high-scale endpoint visibility, live artifact queries, and DFIR collection under AGPL-3.0. Teams running either tool still need a separate patch-deployment workflow and alert-routing stack if replacing a commercial MSP suite."
+      ],
+      "table": {
+        "headers": ["Name", "GitHub Repo", "Raw License", "Stars", "Last Push", "GitHub URL & Primary Role"],
+        "rows": [
+          ["MeshCentral", "Ylianst/MeshCentral", "Apache-2.0", "7,966", "2026-12-23", "https://github.com/Ylianst/MeshCentral — Full open-source web-based remote computer management and RMM server."],
+          ["Velociraptor", "Velocidex/velociraptor", "AGPL-3.0", "4,645", "2026-12-24", "https://github.com/Velocidex/velociraptor — Open-source endpoint visibility, monitoring, and DFIR collection tool."]
+        ]
+      }
+    },
+    {
+      "heading": "3. Remote Support Open-Source Repositories (7 Active Projects)",
+      "paragraphs": [
+        "Remote support is the strongest self-hosted category in terms of GitHub traction, led by RustDesk at 137,442 stars. Note the repository quirk recorded in the verified catalog for Sunshine: the repo identifier is `LizardByte/Sunshine`, while the catalog `pricingUrl` points to `https://github.com/SunshineStream/Sunshine`; both are preserved accurately below. Pick your tool by network path and user persona: RustDesk for cross-platform attended/unattended helpdesk support via your own relay; Apache Guacamole for clientless browser RDP/VNC/SSH jump access; noVNC or KasmVNC when embedding browser sessions inside Linux containers or labs; xrdp for native Linux RDP logins; Sunshine for low-latency graphics/workstation streaming; and Remmina as an engineer's Linux desktop client."
+      ],
+      "table": {
+        "headers": ["Name", "GitHub Repo", "Raw License", "Stars", "Last Push", "GitHub URL & Primary Role"],
+        "rows": [
+          ["RustDesk", "rustdesk/rustdesk", "AGPL-3.0", "137,442", "2026-12-24", "https://github.com/rustdesk/rustdesk — Open-source cross-platform remote desktop software with self-hosted relay."],
+          ["Sunshine", "LizardByte/Sunshine", "GPL-3.0", "45,403", "2026-12-25", "https://github.com/SunshineStream/Sunshine — Self-hosted low-latency remote desktop and game-stream host."],
+          ["noVNC", "novnc/noVNC", "MPL-2.0", "14,314", "2026-12-16", "https://github.com/novnc/noVNC — Browser-based HTML5 VNC client library and remote desktop app."],
+          ["xrdp", "neutrinolabs/xrdp", "Apache-2.0", "6,816", "2026-12-24", "https://github.com/neutrinolabs/xrdp — Open-source RDP server providing graphical remote login for Linux desktops."],
+          ["KasmVNC", "kasmtech/KasmVNC", "GPL-2.0", "5,435", "2026-12-20", "https://github.com/kasmtech/KasmVNC — Modern web-native VNC server for high-performance remote desktops."],
+          ["Apache Guacamole", "apache/guacamole-server", "Apache-2.0", "4,092", "2026-12-15", "https://github.com/apache/guacamole-server — Clientless open-source remote desktop gateway for VNC, RDP, and SSH."],
+          ["Remmina", "FreeRDP/Remmina", "GPL-2.0", "2,596", "2026-02-08", "https://github.com/FreeRDP/Remmina — Open-source Linux remote desktop client for RDP, VNC, SSH, and SPICE."]
+        ]
+      }
+    },
+    {
+      "heading": "4. Zero-Trust Access Open-Source Repositories (8 Active Projects)",
+      "paragraphs": [
+        "Open-source zero-trust networking gives engineering teams remarkable control—especially because WireGuard reduces server overhead and pairs cleanly with existing identity providers. Headscale implements a self-hosted Tailscale-compatible control server (47,317 stars, BSD-3-Clause) and works with the open-source Tailscale client (`tailscale/tailscale`, 41,596 stars, BSD-3-Clause). NetBird OSS and Firezone OSS offer full self-hosted zero-trust platforms with distinct licenses (AGPL-3.0 vs Apache-2.0). Teleport OSS shines for SSH, Kubernetes, and database access with session logging; Pomerium OSS handles identity-aware reverse proxying; OpenVPN covers legacy TLS VPN deployments where WireGuard UDP is blocked; and OpenZiti targets teams embedding zero-trust networking directly into applications."
+      ],
+      "table": {
+        "headers": ["Name", "GitHub Repo", "Raw License", "Stars", "Last Push", "GitHub URL & Primary Role"],
+        "rows": [
+          ["Headscale", "juanfont/headscale", "BSD-3-Clause", "47,317", "2026-12-24", "https://github.com/juanfont/headscale — Self-hosted open-source implementation of the Tailscale control server."],
+          ["Tailscale OSS", "tailscale/tailscale", "BSD-3-Clause", "41,596", "2026-12-23", "https://github.com/tailscale/tailscale — Open-source Tailscale WireGuard client and mesh networking engine."],
+          ["NetBird OSS", "netbirdio/netbird", "AGPL-3.0", "32,070", "2026-12-24", "https://github.com/netbirdio/netbird — Open-source WireGuard zero-trust mesh VPN and access control platform."],
+          ["Teleport OSS", "gravitational/teleport", "AGPL-3.0", "21,224", "2026-12-11", "https://github.com/gravitational/teleport — Open-source identity-native zero-trust access for SSH, K8s, and DBs."],
+          ["OpenVPN", "OpenVPN/openvpn", "Apache-2.0", "15,030", "2026-12-24", "https://github.com/OpenVPN/openvpn — Widely deployed open-source TLS/SSL VPN server and client."],
+          ["Firezone OSS", "firezone/firezone", "Apache-2.0", "9,229", "2026-12-24", "https://github.com/firezone/firezone — Open-source zero-trust remote access platform built on WireGuard and Rust."],
+          ["Pomerium OSS", "pomerium/pomerium", "Apache-2.0", "5,153", "2026-12-25", "https://github.com/pomerium/pomerium — Open-source identity-aware zero-trust access proxy."],
+          ["OpenZiti", "openziti/ziti", "Apache-2.0", "4,587", "2026-12-24", "https://github.com/openziti/ziti — Open-source programmable zero-trust overlay networking SDK and fabric."]
+        ]
+      }
+    },
+    {
+      "heading": "5. Password Manager Open-Source Repositories (4 Active Projects)",
+      "paragraphs": [
+        "Password vaults are the most common first self-hosting project—and also the highest-blast-radius project if backups or TLS break. Vaultwarden (73,255 stars, AGPL-3.0) implements the Bitwarden API in lightweight Rust, making it popular for small teams that want low memory usage and compatibility with Bitwarden clients. Bitwarden Server (20,912 stars, AGPL-3.0) is the official upstream backend if you need direct alignment with Bitwarden's official server stack. KeePassXC (30,845 stars, GPL-2.0) eliminates the central server entirely with local-first encrypted `.kdbx` files (good for solo operators or offline vaults, harder for instant team revocation). Psono Server (115 stars, Apache-2.0) is the only permissive Apache-2.0 team-vault backend on this list."
+      ],
+      "table": {
+        "headers": ["Name", "GitHub Repo", "Raw License", "Stars", "Last Push", "GitHub URL & Primary Role"],
+        "rows": [
+          ["Vaultwarden", "dani-garcia/vaultwarden", "AGPL-3.0", "73,255", "2026-12-24", "https://github.com/dani-garcia/vaultwarden — Lightweight Rust Bitwarden-compatible self-hosted password vault server."],
+          ["KeePassXC", "keepassxreboot/keepassxc", "GPL-2.0", "30,845", "2026-12-23", "https://github.com/keepassxreboot/keepassxc — Cross-platform local-first encrypted password manager using KeePass format."],
+          ["Bitwarden Server", "bitwarden/server", "AGPL-3.0", "20,912", "2026-12-24", "https://github.com/bitwarden/server — Official open-source Bitwarden backend for self-hosted password vaults."],
+          ["Psono Server", "psono/psono-server", "Apache-2.0", "115", "2026-12-18", "https://github.com/psono/psono-server — Open-source zero-knowledge team password manager backend."]
+        ]
+      }
+    },
+    {
+      "heading": "License Trade-Offs: AGPL-3.0 vs GPL vs MPL-2.0 vs Permissive (Apache-2.0 / MIT / BSD-3-Clause)",
+      "paragraphs": [
+        "For pure internal IT use—installing an unmodified server behind your firewall for your own employees—most open-source licenses in this catalog are straightforward to use without royalty fees. License friction starts the moment an MSP offers the software as a hosted service to paying customers, embeds a client library inside a commercial product, or modifies source code and distributes custom binaries.",
+        "Always involve qualified legal counsel before building a commercial product or managed offering around copyleft repositories. The summary table below maps practical procurement trade-offs across every raw license appearing in our 27-repo snapshot."
+      ],
+      "table": {
+        "headers": ["Raw License (Repo Count)", "Catalog Examples", "Internal Unmodified Use", "Modifying & Offering Over a Network (SaaS / MSP)", "Key Procurement / Legal Note"],
+        "rows": [
+          ["Apache-2.0 (10)", "osquery, Headwind MDM OSS, MeshCentral, xrdp, Apache Guacamole, OpenVPN, Firezone OSS, Pomerium OSS, OpenZiti, Psono Server", "Permissive ($0 fee).", "May modify and host commercially without releasing your changes; retain notices.", "Includes express patent grant; favored for embedded and MSP builds."],
+          ["MIT (3)", "Fleet OSS, MicroMDM, NanoMDM", "Permissive ($0 fee).", "May modify, redistribute, or host commercially; keep copyright/license notice.", "Very short and flexible; no explicit patent clause like Apache-2.0."],
+          ["BSD-3-Clause (2)", "Headscale, Tailscale OSS", "Permissive ($0 fee).", "May modify, redistribute, or host commercially; do not use authors' names to endorse.", "Widely accepted for core networking and control-server infrastructure."],
+          ["MPL-2.0 (1)", "noVNC", "Permissive for unmodified use.", "Weak (file-level) copyleft: changes to MPL files must stay open; separate files can stay closed.", "Good middle ground when integrating browser VNC into a commercial console."],
+          ["GPL-2.0 (3)", "KasmVNC, Remmina, KeePassXC", "Permissive for internal use.", "Strong copyleft on binary distribution; network-only use without distributing binaries differs from AGPL.", "Verify exact wording ('only' vs 'or later') and avoid linking into closed client apps."],
+          ["GPL-3.0 (2)", "FreeIPA, Sunshine", "Permissive for internal use.", "Strong copyleft on distribution plus explicit patent/anti-tivoization provisions.", "Straightforward for internal Linux identity or workstations; review before redistribution."],
+          ["AGPL-3.0 (6)", "RustDesk, Velociraptor, NetBird OSS, Teleport OSS, Vaultwarden, Bitwarden Server", "Generally permitted for internal unmodified use.", "Network copyleft trigger: if you run a modified version for users over a network, you must offer corresponding source code.", "MSPs and SaaS vendors modifying or rebranding AGPL tools must seek legal review or license a commercial edition."]
+        ]
+      }
+    },
+    {
+      "heading": "Realistic Self-Hosting Cost Caveats & SaaS Break-Even Framework",
+      "paragraphs": [
+        "Every GitHub license above costs $0 in software royalties, which leads spreadsheets to mark self-hosting as '$0/year.' That omission creates painful surprises six months later. Running identity, remote-access, or password infrastructure yourself shifts vendor margins into real infrastructure bills, maintenance hours, and outage liability—especially when a critical CVE ships on a Friday evening.",
+        "Rather than inventing fake cloud-provider pricing, the table below lists every operational cost line you should plug in using your own VPS invoices and loaded engineering hourly rate (I = annual infrastructure + backup + email/monitoring spend; H = annual maintenance & patching hours; R = loaded hourly IT rate), alongside verified 2026 commercial SaaS anchors from the FleetCormorant catalog so you can test break-even directly: Break-even holds only when (I + H × R) < verified commercial annual spend."
+      ],
+      "table": {
+        "headers": ["Self-Hosting Cost Bucket", "What Actually Drives Spend", "Common Failure Mode When Skipped", "Verified 2026 SaaS Reference Anchor (FleetCormorant)"],
+        "rows": [
+          ["VPS / Compute, Memory & Egress", "Dedicated VMs, public IPv4, relay bandwidth (especially RustDesk, MeshCentral, Guacamole, and WireGuard DERP relays).", "Underpowered single-node VM drops sessions or saturates relay bandwidth during remote-work peaks.", "RustDesk Pro Basic: $286.56/yr ($23.88/mo annual, 10 users / 100 devices)."],
+          ["TLS Certificates, Domains & DNS", "ACME automation, reverse proxy config, internal DNS records, Apple APNs certificates (MicroMDM/NanoMDM), and SMTP relay for invites/2FA.", "Expired TLS or APNs cert locks out all clients or breaks device check-ins overnight.", "Headwind MDM Cloud: $19/device/yr ($950/yr for 50 dev) vs $2,990 perpetual self-hosted license."],
+          ["Encrypted Off-Site Backups & Restore Drills", "Automated encrypted snapshots of SQLite/PostgreSQL/keys, separate object-storage bucket, retention rules, and quarterly test restores.", "A corrupted Vaultwarden or Bitwarden database without tested offline backups erases company credentials.", "Bitwarden Teams: $480/yr (10 seats), $2,400/yr (50 seats), $4,800/yr (100 seats)."],
+          ["OS, Container & App Patching Labor (H × R)", "Routine Linux/Docker updates, upstream breaking-change migrations, firewall tuning, SSO integration, and emergency CVE patching.", "Running unpatched internet-facing VPN, RDP gateway, or password server turns a $0 license into breach exposure.", "Firezone Team: $2,502/yr (50 seats) / $5,004/yr (100 seats); Twingate Teams: $3,000/yr (50 seats)."],
+          ["High Availability, Monitoring & Audit Logs", "Uptime alerting, log shipping, failover node, on-call ownership when the primary admin is on vacation.", "Bus factor of 1: nobody else knows the root key, backup passphrase, or recovery runbook.", "1Password Business: $5,394/yr (50 seats); Tailscale Standard (full-seat): $4,800/yr (50 seats); Fleet Premium: $4,200/yr (50 hosts)."]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Break-Even Mental Check (Using Exact Verified Commercial Anchors)",
+      "paragraphs": [
+        "Notice how sharply the break-even math shifts with team size—without guessing any unverified VPS invoice:",
+        "At 10 employees, Bitwarden Teams costs $480.00/year, Zoho Vault Standard costs $108.00/year, Cloudflare Zero Trust is $0.00/year, Firezone Team is $500.40/year ($500.00 exact), and RustDesk Pro Basic (covering 10 login users and 100 devices) is $286.56/year. Even if your VPS, storage, and domain bill were negligible, spending just 1 to 2 engineering hours per month maintaining, patching, and backing up a server quickly exceeds the entire SaaS invoice. Self-hosting at 10 seats makes sense primarily for strict data-residency control, air-gapped labs, or teams already operating hardened Linux infrastructure.",
+        "At 100 to 250 employees, the economics flip. At 100 employees, commercial SaaS anchors climb to $4,800.00/year (Bitwarden Teams), $5,004.00/year (Firezone Team), $9,600.00/year (Tailscale Standard full-seat), and $10,788.00/year (1Password Business). At 250 employees, those four lines reach $12,000.00/year, $12,510.00/year, $24,000.00/year, and $26,970.00/year—now large enough to fund redundant VMs, off-site backups, and scheduled engineering maintenance if you already employ Linux/DevOps staff."
+      ],
+      "bullets": [
+        "Start with SaaS or managed entry tiers when headcount is small and you lack a dedicated Linux admin.",
+        "Pilot open-source projects on non-critical traffic first; prove backup restoration and upgrade rollback before moving production secrets or remote support.",
+        "Write down key ownership (backup encryption keys, APNs cert owners, reverse-proxy configs) so at least two staff members can recover the stack.",
+        "Prefer commercial add-ons when they buy auditability cheaply—for instance, comparing self-hosted Headwind MDM OSS vs Headwind's published $2,990 perpetual Premium license or RustDesk OSS vs RustDesk Pro Basic ($286.56/year annual) for SSO and audit logs."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are all 27 open-source repositories in this guide genuinely active?",
+      "a": "In the verified 2026-12-25 snapshot, 25 of the 27 repositories had GitHub pushes in December 2026, MicroMDM pushed on 2026-11-16, and Remmina pushed on 2026-02-08. Always inspect open issues, security advisories, and release cadence yourself before deploying any repository to internet-facing servers."
+    },
+    {
+      "q": "Does AGPL-3.0 stop my company from self-hosting RustDesk, Vaultwarden, or NetBird OSS internally?",
+      "a": "No. Generally, running an unmodified AGPL-3.0 application internally for your own employees is permitted at $0 license cost. Obligations intensify if you modify the code and offer it to external users over a network, rebrand it, or bundle it into a commercial service—seek qualified legal advice in those scenarios."
+    },
+    {
+      "q": "Why pick Vaultwarden over official Bitwarden Server (or vice versa)?",
+      "a": "Vaultwarden (73,255 stars, AGPL-3.0) is written in Rust and uses minimal resources, making it popular for small self-hosted setups compatible with Bitwarden apps. Bitwarden Server (20,912 stars, AGPL-3.0) is the official upstream server stack, which some buyers prefer for direct vendor alignment or smoother migration to paid Bitwarden Teams ($4/user/mo) or Enterprise ($6/user/mo)."
+    },
+    {
+      "q": "Can Headscale completely replace Tailscale without any extra effort?",
+      "a": "Headscale (47,317 stars, BSD-3-Clause) implements the Tailscale control server and works with the open-source Tailscale client (41,596 stars, BSD-3-Clause). However, you take on operating the server, TLS certificates, identity integration, ACL policy files, DERP relay sizing, upgrades, and uptime monitoring yourself—none of which are managed for you as on Tailscale SaaS."
+    },
+    {
+      "q": "Is self-hosted MDM like MicroMDM or NanoMDM easier than Jamf or SimpleMDM?",
+      "a": "No—it is more flexible and lowers license spend, but harder to operate. Both MicroMDM and NanoMDM are headless Go servers requiring Apple Push Notification certificates, reverse proxies, enrollment profiles, and custom admin tooling or UI integrations."
+    },
+    {
+      "q": "Why are there only 2 repositories listed under RMM & Patching?",
+      "a": "FleetCormorant only includes verified active GitHub repositories matching each category without padding with stale forks. MeshCentral (Apache-2.0) covers remote management and RMM basics, while Velociraptor (AGPL-3.0) focuses on endpoint visibility and DFIR; full third-party patching and ticketing typically require additional tooling or a commercial MSP platform."
+    },
+    {
+      "q": "Does self-hosting automatically improve security or satisfy customer compliance audits?",
+      "a": "No. Self-hosting improves control over where data lives, but it also makes your team solely responsible for patching, TLS hardening, access control, backup integrity, and incident response. This guide is informational only and is not a cybersecurity audit, compliance certification, or legal opinion."
+    }
+  ],
+  "sources": [
+    { "label": "osquery (osquery/osquery)", "url": "https://github.com/osquery/osquery" },
+    { "label": "Fleet OSS (fleetdm/fleet)", "url": "https://github.com/fleetdm/fleet" },
+    { "label": "MicroMDM (micromdm/micromdm)", "url": "https://github.com/micromdm/micromdm" },
+    { "label": "FreeIPA (freeipa/freeipa)", "url": "https://github.com/freeipa/freeipa" },
+    { "label": "NanoMDM (micromdm/nanomdm)", "url": "https://github.com/micromdm/nanomdm" },
+    { "label": "Headwind MDM OSS (h-mdm/hmdm-server)", "url": "https://github.com/h-mdm/hmdm-server" },
+    { "label": "MeshCentral (Ylianst/MeshCentral)", "url": "https://github.com/Ylianst/MeshCentral" },
+    { "label": "Velociraptor (Velocidex/velociraptor)", "url": "https://github.com/Velocidex/velociraptor" },
+    { "label": "RustDesk (rustdesk/rustdesk)", "url": "https://github.com/rustdesk/rustdesk" },
+    { "label": "Sunshine (LizardByte/Sunshine)", "url": "https://github.com/SunshineStream/Sunshine" },
+    { "label": "noVNC (novnc/noVNC)", "url": "https://github.com/novnc/noVNC" },
+    { "label": "xrdp (neutrinolabs/xrdp)", "url": "https://github.com/neutrinolabs/xrdp" },
+    { "label": "KasmVNC (kasmtech/KasmVNC)", "url": "https://github.com/kasmtech/KasmVNC" },
+    { "label": "Apache Guacamole (apache/guacamole-server)", "url": "https://github.com/apache/guacamole-server" },
+    { "label": "Remmina (FreeRDP/Remmina)", "url": "https://github.com/FreeRDP/Remmina" },
+    { "label": "Headscale (juanfont/headscale)", "url": "https://github.com/juanfont/headscale" },
+    { "label": "Tailscale OSS (tailscale/tailscale)", "url": "https://github.com/tailscale/tailscale" },
+    { "label": "NetBird OSS (netbirdio/netbird)", "url": "https://github.com/netbirdio/netbird" },
+    { "label": "Teleport OSS (gravitational/teleport)", "url": "https://github.com/gravitational/teleport" },
+    { "label": "OpenVPN (OpenVPN/openvpn)", "url": "https://github.com/OpenVPN/openvpn" },
+    { "label": "Firezone OSS (firezone/firezone)", "url": "https://github.com/firezone/firezone" },
+    { "label": "Pomerium OSS (pomerium/pomerium)", "url": "https://github.com/pomerium/pomerium" },
+    { "label": "OpenZiti (openziti/ziti)", "url": "https://github.com/openziti/ziti" },
+    { "label": "Vaultwarden (dani-garcia/vaultwarden)", "url": "https://github.com/dani-garcia/vaultwarden" },
+    { "label": "KeePassXC (keepassxreboot/keepassxc)", "url": "https://github.com/keepassxreboot/keepassxc" },
+    { "label": "Bitwarden Server (bitwarden/server)", "url": "https://github.com/bitwarden/server" },
+    { "label": "Psono Server (psono/psono-server)", "url": "https://github.com/psono/psono-server" }
+  ]
+}

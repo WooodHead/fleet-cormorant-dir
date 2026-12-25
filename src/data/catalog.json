@@ -1,0 +1,2414 @@
+{
+  "verifiedDate": "2026-12-25",
+  "items": [
+    {
+      "slug": "jamf-pro",
+      "name": "Jamf Pro",
+      "url": "https://www.jamf.com",
+      "pricingUrl": "https://www.jamf.com/pricing/",
+      "cat": "mdm-uem",
+      "desc": "Enterprise Apple MDM for macOS, iOS, iPadOS, and tvOS device fleets.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_device",
+        "planName": "Jamf for Mac",
+        "annualMonthly": 13.25,
+        "monthlyRate": 13.25,
+        "minDevices": 25,
+        "note": "Billed annually; 25-device minimum. Jamf for Mobile listed at $6.08/device/mo annual.",
+        "sourceUrl": "https://www.jamf.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "jamf-now",
+      "name": "Jamf Now",
+      "url": "https://www.jamf.com/products/jamf-now/",
+      "pricingUrl": "https://www.jamf.com/pricing/",
+      "cat": "mdm-uem",
+      "desc": "Simple cloud Apple MDM for small businesses with 3 free devices.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_device",
+        "planName": "Jamf Now",
+        "annualMonthly": 4.0,
+        "monthlyRate": 4.0,
+        "note": "Starting at $4 per device/month on published Jamf pricing page.",
+        "sourceUrl": "https://www.jamf.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "kandji",
+      "name": "Kandji",
+      "url": "https://www.kandji.io",
+      "pricingUrl": "https://www.kandji.io/pricing/",
+      "cat": "mdm-uem",
+      "desc": "Automated Apple device management, patching, and endpoint security.",
+      "model": "quote"
+    },
+    {
+      "slug": "mosyle",
+      "name": "Mosyle",
+      "url": "https://business.mosyle.com",
+      "pricingUrl": "https://business.mosyle.com/pricing",
+      "cat": "mdm-uem",
+      "desc": "Unified Apple MDM, SSO, and endpoint security for SMBs and schools.",
+      "model": "quote"
+    },
+    {
+      "slug": "addigy",
+      "name": "Addigy",
+      "url": "https://addigy.com",
+      "pricingUrl": "https://addigy.com/pricing/",
+      "cat": "mdm-uem",
+      "desc": "Real-time cloud Apple MDM designed for MSPs and IT teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "hexnode",
+      "name": "Hexnode UEM",
+      "url": "https://www.hexnode.com",
+      "pricingUrl": "https://www.hexnode.com/mobile-device-management/pricing/",
+      "cat": "mdm-uem",
+      "desc": "Cross-platform UEM for Android, iOS, Windows, macOS, and kiosks.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_device",
+        "planName": "Pro MDM Essentials",
+        "annualMonthly": 2.2,
+        "monthlyRate": 2.2,
+        "minDevices": 15,
+        "note": "Billed annually (10% annual discount); 15-device minimum, includes 2 technicians. Enterprise $3.20, Ultimate $4.70.",
+        "sourceUrl": "https://www.hexnode.com/pricing/uem/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "scalefusion",
+      "name": "Scalefusion",
+      "url": "https://scalefusion.com",
+      "pricingUrl": "https://scalefusion.com/pricing",
+      "cat": "mdm-uem",
+      "desc": "Unified endpoint management, kiosk lockdown, and remote cast support.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_device",
+        "planName": "Essential",
+        "annualMonthly": 2.0,
+        "monthlyRate": 2.0,
+        "note": "$24 billed annually ($2/device/mo). Growth $3.50, Business $5, Enterprise $6.",
+        "sourceUrl": "https://scalefusion.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "miradore",
+      "name": "Miradore",
+      "url": "https://www.miradore.com",
+      "pricingUrl": "https://www.miradore.com/pricing/",
+      "cat": "mdm-uem",
+      "desc": "Lightweight cloud MDM supporting Android, iOS, macOS, and Windows.",
+      "model": "quote"
+    },
+    {
+      "slug": "simplemdm",
+      "name": "SimpleMDM",
+      "url": "https://simplemdm.com",
+      "pricingUrl": "https://simplemdm.com/pricing/",
+      "cat": "mdm-uem",
+      "desc": "API-first Apple MDM platform built for IT admins and MSPs.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_device",
+        "planName": "Standard",
+        "annualMonthly": 2.5,
+        "monthlyRate": 2.5,
+        "note": "Billed annually (save 18% vs monthly); includes hosted Munki integration.",
+        "sourceUrl": "https://simplemdm.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "jumpcloud",
+      "name": "JumpCloud",
+      "url": "https://jumpcloud.com",
+      "pricingUrl": "https://jumpcloud.com/pricing",
+      "cat": "mdm-uem",
+      "desc": "Open directory platform unifying identity, SSO, and cross-OS MDM.",
+      "model": "quote"
+    },
+    {
+      "slug": "rippling-mdm",
+      "name": "Rippling IT",
+      "url": "https://www.rippling.com/device-management",
+      "pricingUrl": "https://www.rippling.com/pricing",
+      "cat": "mdm-uem",
+      "desc": "Employee-linked device management, app provisioning, and inventory.",
+      "model": "quote"
+    },
+    {
+      "slug": "fleet-mdm",
+      "name": "Fleet",
+      "url": "https://fleetdm.com",
+      "pricingUrl": "https://fleetdm.com/pricing",
+      "cat": "mdm-uem",
+      "desc": "Open-core osquery-based MDM and device visibility across macOS, Linux, and Windows.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_device",
+        "planName": "Premium",
+        "annualMonthly": 7.0,
+        "monthlyRate": 7.0,
+        "freeTier": true,
+        "note": "Open-source Free tier ($0/host/mo). Premium $7/host/mo billed annually.",
+        "sourceUrl": "https://fleetdm.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "soti-mobicontrol",
+      "name": "SOTI MobiControl",
+      "url": "https://soti.net/products/soti-mobicontrol/",
+      "pricingUrl": "https://soti.net",
+      "cat": "mdm-uem",
+      "desc": "Ruggedized and mobile device MDM for logistics, retail, and field ops.",
+      "model": "quote"
+    },
+    {
+      "slug": "manageengine-mdm",
+      "name": "ManageEngine Endpoint Central",
+      "url": "https://www.manageengine.com/products/desktop-central/",
+      "pricingUrl": "https://www.manageengine.com/products/desktop-central/edition-comparison-matrix.html",
+      "cat": "mdm-uem",
+      "desc": "Unified desktop management, OS deployment, patching, and MDM.",
+      "model": "quote"
+    },
+    {
+      "slug": "esper",
+      "name": "Esper",
+      "url": "https://www.esper.io",
+      "pricingUrl": "https://www.esper.io/pricing",
+      "cat": "mdm-uem",
+      "desc": "DevOps-ready MDM for dedicated Android, kiosk, and edge devices.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_device",
+        "planName": "Genesis",
+        "annualMonthly": 2.0,
+        "monthlyRate": 2.0,
+        "note": "Bridge $4/device/mo and Architect $6/device/mo.",
+        "sourceUrl": "https://www.esper.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "tiny-mdm",
+      "name": "TinyMDM",
+      "url": "https://www.tinymdm.net",
+      "pricingUrl": "https://www.tinymdm.net/pricing/",
+      "cat": "mdm-uem",
+      "desc": "Simple Android Enterprise MDM with kiosk mode and app management.",
+      "model": "quote"
+    },
+    {
+      "slug": "applivery",
+      "name": "Applivery",
+      "url": "https://www.applivery.com",
+      "pricingUrl": "https://www.applivery.com/pricing/",
+      "cat": "mdm-uem",
+      "desc": "European UEM for macOS, iOS, Android, and Windows with app distribution.",
+      "model": "quote"
+    },
+    {
+      "slug": "suremdm",
+      "name": "42Gears SureMDM",
+      "url": "https://www.42gears.com/products/suremdm/",
+      "pricingUrl": "https://www.42gears.com/pricing/",
+      "cat": "mdm-uem",
+      "desc": "Multi-OS MDM with rugged IoT, VR, and kiosk fleet controls.",
+      "model": "quote"
+    },
+    {
+      "slug": "knox-manage",
+      "name": "Samsung Knox Manage",
+      "url": "https://www.samsungknox.com/en/solutions/it-solutions/knox-manage",
+      "pricingUrl": "https://www.samsungknox.com",
+      "cat": "mdm-uem",
+      "desc": "Cloud-based EMM built for Samsung Galaxy and cross-platform fleets.",
+      "model": "quote"
+    },
+    {
+      "slug": "tanium",
+      "name": "Tanium",
+      "url": "https://www.tanium.com",
+      "pricingUrl": "https://www.tanium.com",
+      "cat": "mdm-uem",
+      "desc": "Autonomous endpoint management for real-time enterprise visibility and patching.",
+      "model": "quote"
+    },
+    {
+      "slug": "ivanti-uem",
+      "name": "Ivanti Neurons UEM",
+      "url": "https://www.ivanti.com",
+      "pricingUrl": "https://www.ivanti.com",
+      "cat": "mdm-uem",
+      "desc": "Automated endpoint discovery, patch management, and UEM suite.",
+      "model": "quote"
+    },
+    {
+      "slug": "matrix42",
+      "name": "Matrix42",
+      "url": "https://www.matrix42.com",
+      "pricingUrl": "https://www.matrix42.com",
+      "cat": "mdm-uem",
+      "desc": "European digital workspace, UEM, and IT asset management platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "cortado-mdm",
+      "name": "Cortado MDM",
+      "url": "https://www.cortado.com",
+      "pricingUrl": "https://www.cortado.com/en/pricing/",
+      "cat": "mdm-uem",
+      "desc": "Business MDM supporting Android Enterprise, iOS, and Windows.",
+      "model": "quote"
+    },
+    {
+      "slug": "relution",
+      "name": "Relution",
+      "url": "https://relution.io",
+      "pricingUrl": "https://relution.io/en/pricing/",
+      "cat": "mdm-uem",
+      "desc": "GDPR-aligned cross-platform MDM for enterprises and education.",
+      "model": "quote"
+    },
+    {
+      "slug": "primo-it",
+      "name": "Primo",
+      "url": "https://www.getprimo.com",
+      "pricingUrl": "https://www.getprimo.com/pricing",
+      "cat": "mdm-uem",
+      "desc": "Zero-touch laptop MDM, SaaS access, and hardware lifecycle for SMBs.",
+      "model": "quote"
+    },
+    {
+      "slug": "electric",
+      "name": "Electric",
+      "url": "https://www.electric.ai",
+      "pricingUrl": "https://www.electric.ai/pricing",
+      "cat": "mdm-uem",
+      "desc": "IT management, MDM, onboarding, and helpdesk automation for SMBs.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Pro (MDM + Automation)",
+        "annualMonthly": 25.0,
+        "monthlyRate": 25.0,
+        "freeTier": true,
+        "note": "Free asset-tracking tier ($0/user/mo). Essentials $10/user/mo (SaaS apps), Pro $25/user/mo (MDM).",
+        "sourceUrl": "https://electric.ai/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "swif-ai",
+      "name": "Swif.ai",
+      "url": "https://www.swif.ai",
+      "pricingUrl": "https://www.swif.ai/pricing",
+      "cat": "mdm-uem",
+      "desc": "Cross-platform MDM with automated SOC 2 / ISO device compliance checks.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Standard",
+        "annualMonthly": 5.5,
+        "monthlyRate": 5.5,
+        "freeUpTo": 2,
+        "freeTier": true,
+        "note": "Free forever for 2 users (1 device each). Paid yearly $5.50/seat/mo; Growth $11/seat/mo.",
+        "sourceUrl": "https://www.swif.ai/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "trio",
+      "name": "Trio",
+      "url": "https://www.trio.so",
+      "pricingUrl": "https://www.trio.so/pricing/",
+      "cat": "mdm-uem",
+      "desc": "Lightweight cloud MDM across Windows, macOS, Linux, and mobile.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_device",
+        "planName": "Essentials",
+        "annualMonthly": 5.0,
+        "monthlyRate": 6.0,
+        "note": "Annual $60/device/yr ($5/mo) vs $6/mo. Secure $8/$10, Pro $11/$14.",
+        "sourceUrl": "https://www.trio.so/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "mambo-emm",
+      "name": "Mambo EMM",
+      "url": "https://mamboemm.com",
+      "pricingUrl": "https://mamboemm.com/pricing/",
+      "cat": "mdm-uem",
+      "desc": "Android Enterprise MDM with kiosk lockdowns and geofencing.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_device",
+        "planName": "Basic",
+        "annualMonthly": 0.99,
+        "monthlyRate": 0.99,
+        "note": "Standard $1.49 and Advanced $2.49 per device/month.",
+        "sourceUrl": "https://mamboemm.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "nomid-mdm",
+      "name": "Nomid MDM",
+      "url": "https://www.nomidmdm.com",
+      "pricingUrl": "https://www.nomidmdm.com",
+      "cat": "mdm-uem",
+      "desc": "Managed macOS and mobile device administration platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "headwind-mdm",
+      "name": "Headwind MDM",
+      "url": "https://h-mdm.com",
+      "pricingUrl": "https://h-mdm.com/pricing/",
+      "cat": "mdm-uem",
+      "desc": "Open-source-backed Android MDM with self-hosted and cloud plans.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_device",
+        "planName": "Cloud",
+        "annualMonthly": 1.58,
+        "monthlyRate": 1.58,
+        "note": "$19 per device/year ($1.58/mo equiv.). Self-hosted Premium perpetual $2,990 one-time.",
+        "sourceUrl": "https://h-mdm.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "ninjaone",
+      "name": "NinjaOne",
+      "url": "https://www.ninjaone.com",
+      "pricingUrl": "https://www.ninjaone.com/pricing/",
+      "cat": "rmm-patching",
+      "desc": "Automated endpoint management, RMM, patching, and backup for IT/MSPs.",
+      "model": "quote"
+    },
+    {
+      "slug": "syncro",
+      "name": "Syncro",
+      "url": "https://syncromsp.com",
+      "pricingUrl": "https://syncromsp.com/pricing/",
+      "cat": "rmm-patching",
+      "desc": "Combined RMM, PSA, and remote access billed flat per technician.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_tech",
+        "planName": "Core Plan",
+        "annualMonthly": 129.0,
+        "monthlyRate": 159.0,
+        "note": "RMM + PSA per technician. Team plan $179 annual / $209 monthly.",
+        "sourceUrl": "https://syncrosecure.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "superops",
+      "name": "SuperOps",
+      "url": "https://superops.com",
+      "pricingUrl": "https://superops.com/pricing",
+      "cat": "rmm-patching",
+      "desc": "Unified PSA and RMM built for modern managed service providers.",
+      "model": "quote"
+    },
+    {
+      "slug": "gorelo",
+      "name": "Gorelo",
+      "url": "https://www.gorelo.io",
+      "pricingUrl": "https://www.gorelo.io/pricing/",
+      "cat": "rmm-patching",
+      "desc": "Per-tech RMM and PSA platform built with MSP automation workflows.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_tech",
+        "planName": "Full Platform Access",
+        "annualMonthly": 99.0,
+        "monthlyRate": 149.0,
+        "note": "Per technician (PSA + RMM + docs). PSA-only $59/$79, single-client $39/$49.",
+        "sourceUrl": "https://www.gorelo.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "pulseway",
+      "name": "Pulseway",
+      "url": "https://www.pulseway.com",
+      "pricingUrl": "https://www.pulseway.com/pricing",
+      "cat": "rmm-patching",
+      "desc": "Mobile-first RMM with automated patching and remote control.",
+      "model": "quote"
+    },
+    {
+      "slug": "automox",
+      "name": "Automox",
+      "url": "https://www.automox.com",
+      "pricingUrl": "https://www.automox.com/pricing",
+      "cat": "rmm-patching",
+      "desc": "Cloud-native cross-platform autonomous patching and configuration.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_device",
+        "planName": "OS Patching",
+        "annualMonthly": 1.0,
+        "monthlyRate": 1.0,
+        "note": "$1/endpoint/mo with annual commitment; full automation bundle is custom quote.",
+        "sourceUrl": "https://www.automox.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "patch-my-pc",
+      "name": "Patch My PC",
+      "url": "https://patchmypc.com",
+      "pricingUrl": "https://patchmypc.com/pricing",
+      "cat": "rmm-patching",
+      "desc": "Automated third-party app patching for Intune and ConfigMgr.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Enterprise",
+        "annualMonthly": 291.67,
+        "monthlyRate": 291.67,
+        "bands": [
+          {
+            "upTo": 1000,
+            "annualMonthly": 291.67,
+            "monthlyRate": 291.67
+          },
+          {
+            "upTo": 2000,
+            "annualMonthly": 583.33,
+            "monthlyRate": 583.33
+          }
+        ],
+        "note": "$3.50/device/yr starting at $3,500/yr covering up to 1,000 devices. Plus $5/device/yr ($5,000/yr min).",
+        "sourceUrl": "https://patchmypc.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "pdq-deploy",
+      "name": "PDQ Deploy & Connect",
+      "url": "https://www.pdq.com",
+      "pricingUrl": "https://www.pdq.com/pricing/",
+      "cat": "rmm-patching",
+      "desc": "Agent-based and LAN Windows patch automation and software inventory.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_device",
+        "planName": "PDQ Connect Basic",
+        "annualMonthly": 1.0,
+        "monthlyRate": 1.0,
+        "minDevices": 100,
+        "note": "$12/device/yr ($1/mo equiv.), 100-device minimum. Plus $18/yr, Premium $28/yr.",
+        "sourceUrl": "https://www.pdq.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "kaseya-vsa",
+      "name": "Kaseya VSA",
+      "url": "https://www.kaseya.com/products/vsa/",
+      "pricingUrl": "https://www.kaseya.com",
+      "cat": "rmm-patching",
+      "desc": "Enterprise RMM and endpoint automation across MSP and internal IT.",
+      "model": "quote"
+    },
+    {
+      "slug": "connectwise-rmm",
+      "name": "ConnectWise RMM",
+      "url": "https://www.connectwise.com/platform/rmm",
+      "pricingUrl": "https://www.connectwise.com",
+      "cat": "rmm-patching",
+      "desc": "Scalable MSP remote monitoring, scripting, and NOC-backed RMM.",
+      "model": "quote"
+    },
+    {
+      "slug": "datto-rmm",
+      "name": "Datto RMM",
+      "url": "https://www.datto.com/products/rmm/",
+      "pricingUrl": "https://www.datto.com",
+      "cat": "rmm-patching",
+      "desc": "Cloud RMM with automated ransomware rollback and scripting.",
+      "model": "quote"
+    },
+    {
+      "slug": "level-io",
+      "name": "Level",
+      "url": "https://level.io",
+      "pricingUrl": "https://level.io/pricing",
+      "cat": "rmm-patching",
+      "desc": "Browser-based modern RMM priced per endpoint with zero contracts.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_device",
+        "planName": "All-Inclusive RMM",
+        "annualMonthly": 2.0,
+        "monthlyRate": 2.0,
+        "freeUpTo": 10,
+        "freeTier": true,
+        "note": "First 10 devices free, then $2/device/mo with every feature included.",
+        "sourceUrl": "https://level.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "optitune",
+      "name": "OptiTune",
+      "url": "https://www.bravurasoftware.com/optitune/",
+      "pricingUrl": "https://www.bravurasoftware.com/optitune/pricing.aspx",
+      "cat": "rmm-patching",
+      "desc": "Windows RMM with patching, remote connect, and antivirus integration.",
+      "model": "quote"
+    },
+    {
+      "slug": "itarian",
+      "name": "Itarian",
+      "url": "https://www.itarian.com",
+      "pricingUrl": "https://www.itarian.com/pricing.php",
+      "cat": "rmm-patching",
+      "desc": "Free-tier IT service desk, RMM, and endpoint security suite.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_device",
+        "planName": "ITarian Device RMM",
+        "annualMonthly": 1.04,
+        "monthlyRate": 1.25,
+        "freeTier": true,
+        "note": "1\u201399 devices: $12.50/yr ($1.04/mo) or $1.25/mo. Volume tiers drop to $0.95/mo (1000+).",
+        "sourceUrl": "https://www.itarian.com/pricing.php",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "domotz",
+      "name": "Domotz",
+      "url": "https://www.domotz.com",
+      "pricingUrl": "https://www.domotz.com/pricing/",
+      "cat": "rmm-patching",
+      "desc": "Network monitoring, SNMP, and remote device management for MSPs.",
+      "model": "quote"
+    },
+    {
+      "slug": "auvik",
+      "name": "Auvik",
+      "url": "https://www.auvik.com",
+      "pricingUrl": "https://www.auvik.com/pricing/",
+      "cat": "rmm-patching",
+      "desc": "Cloud network topology mapping, traffic analytics, and SaaS management.",
+      "model": "quote"
+    },
+    {
+      "slug": "heimdal",
+      "name": "Heimdal",
+      "url": "https://heimdalsecurity.com",
+      "pricingUrl": "https://heimdalsecurity.com",
+      "cat": "rmm-patching",
+      "desc": "Unified patching, privileged access, and endpoint security platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "syxsense",
+      "name": "Syxsense",
+      "url": "https://www.syxsense.com",
+      "pricingUrl": "https://www.syxsense.com",
+      "cat": "rmm-patching",
+      "desc": "Unified patch management, vulnerability scanning, and IT automation.",
+      "model": "quote"
+    },
+    {
+      "slug": "manageengine-patch",
+      "name": "ManageEngine Patch Manager Plus",
+      "url": "https://www.manageengine.com/patch-management/",
+      "pricingUrl": "https://www.manageengine.com/patch-management/pricing.html",
+      "cat": "rmm-patching",
+      "desc": "Cross-OS automated patching free for up to 25 endpoints.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Patch Manager Plus Cloud",
+        "annualMonthly": 28.75,
+        "monthlyRate": 34.5,
+        "bands": [
+          {
+            "upTo": 50,
+            "annualMonthly": 28.75,
+            "monthlyRate": 34.5
+          },
+          {
+            "upTo": 100,
+            "annualMonthly": 49.58,
+            "monthlyRate": 59.5
+          },
+          {
+            "upTo": 250,
+            "annualMonthly": 99.58,
+            "monthlyRate": 119.5
+          },
+          {
+            "upTo": 500,
+            "annualMonthly": 178.75,
+            "monthlyRate": 214.5
+          },
+          {
+            "upTo": 1000,
+            "annualMonthly": 316.25,
+            "monthlyRate": 379.5
+          },
+          {
+            "upTo": 2500,
+            "annualMonthly": 653.75,
+            "monthlyRate": 784.5
+          }
+        ],
+        "note": "Cloud tier with 1 tech: 50=$345/yr, 100=$595/yr, 250=$1,195/yr, 500=$2,145/yr, 1000=$3,795/yr.",
+        "sourceUrl": "https://www.manageengine.com/patch-management/pricing.html",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "barracuda-rmm",
+      "name": "Barracuda RMM",
+      "url": "https://www.barracudamsp.com/products/rmm/",
+      "pricingUrl": "https://www.barracudamsp.com",
+      "cat": "rmm-patching",
+      "desc": "Security-centric RMM built for MSP fleets and managed firewalls.",
+      "model": "quote"
+    },
+    {
+      "slug": "riverbed-ap",
+      "name": "Adaptiva",
+      "url": "https://adaptiva.com",
+      "pricingUrl": "https://adaptiva.com",
+      "cat": "rmm-patching",
+      "desc": "Autonomous enterprise patch management and peer-to-peer content delivery.",
+      "model": "quote"
+    },
+    {
+      "slug": "qualys-patch",
+      "name": "Qualys Patch Management",
+      "url": "https://www.qualys.com/apps/patch-management/",
+      "pricingUrl": "https://www.qualys.com",
+      "cat": "rmm-patching",
+      "desc": "Cloud security-linked vulnerability remediation and OS patching.",
+      "model": "quote"
+    },
+    {
+      "slug": "vicarius",
+      "name": "Vicarius vRx",
+      "url": "https://www.vicarius.io",
+      "pricingUrl": "https://www.vicarius.io/pricing",
+      "cat": "rmm-patching",
+      "desc": "Autonomous vulnerability remediation and patchless protection.",
+      "model": "quote"
+    },
+    {
+      "slug": "hudu-docs",
+      "name": "Hudu",
+      "url": "https://www.hudu.com",
+      "pricingUrl": "https://www.hudu.com/pricing",
+      "cat": "rmm-patching",
+      "desc": "Self-hosted IT documentation, password vault, and asset tracking for MSPs.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_tech",
+        "planName": "Standard",
+        "annualMonthly": 27.0,
+        "monthlyRate": 27.0,
+        "note": "$27/user/mo billed annually (10% annual savings), no minimums or contracts.",
+        "sourceUrl": "https://www.hudu.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "splashtop",
+      "name": "Splashtop",
+      "url": "https://www.splashtop.com",
+      "pricingUrl": "https://www.splashtop.com/pricing",
+      "cat": "remote-support",
+      "desc": "Fast business remote desktop access and attended IT support.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Remote Access Pro",
+        "annualMonthly": 8.25,
+        "monthlyRate": 8.25,
+        "note": "$99/user/yr ($8.25/mo). Solo $6/mo ($72/yr), Performance $13/user/mo ($149/yr).",
+        "sourceUrl": "https://www.splashtop.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "teamviewer",
+      "name": "TeamViewer",
+      "url": "https://www.teamviewer.com",
+      "pricingUrl": "https://www.teamviewer.com/en-us/pricing/",
+      "cat": "remote-support",
+      "desc": "Global enterprise remote desktop, mobile support, and IoT access.",
+      "model": "quote"
+    },
+    {
+      "slug": "screenconnect",
+      "name": "ConnectWise ScreenConnect",
+      "url": "https://www.screenconnect.com",
+      "pricingUrl": "https://www.screenconnect.com/pricing",
+      "cat": "remote-support",
+      "desc": "High-speed remote support and unattended access built for IT helpdesks.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_tech",
+        "planName": "Standard",
+        "annualMonthly": 47.0,
+        "monthlyRate": 47.0,
+        "note": "$47/mo per concurrent tech billed annually. One (single license) $30/mo; Premium $57/mo.",
+        "sourceUrl": "https://www.screenconnect.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "remotepc",
+      "name": "RemotePC",
+      "url": "https://www.remotepc.com",
+      "pricingUrl": "https://www.remotepc.com/pricing.htm",
+      "cat": "remote-support",
+      "desc": "Affordable always-on remote access for SMB offices and teams.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Team / Enterprise",
+        "annualMonthly": 18.72,
+        "monthlyRate": 24.96,
+        "bands": [
+          {
+            "upTo": 50,
+            "annualMonthly": 18.72,
+            "monthlyRate": 24.96
+          },
+          {
+            "upTo": 100,
+            "annualMonthly": 37.47,
+            "monthlyRate": 49.96
+          }
+        ],
+        "note": "Team covers 50 computers ($18.72/mo annual, $24.96 monthly); Enterprise covers 100 computers ($37.47/$49.96).",
+        "sourceUrl": "https://www.remotepc.com/pricing.htm",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "zoho-assist",
+      "name": "Zoho Assist",
+      "url": "https://www.zoho.com/assist/",
+      "pricingUrl": "https://www.zoho.com/assist/pricing.html",
+      "cat": "remote-support",
+      "desc": "Cloud remote support and unattended access with free entry tier.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_tech",
+        "planName": "Standard",
+        "annualMonthly": 10.0,
+        "monthlyRate": 10.0,
+        "freeTier": true,
+        "note": "$10/tech/mo billed annually; Professional $15, Enterprise $24. Free unattended tier available.",
+        "sourceUrl": "https://www.zoho.com/assist/pricing.html",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "supremo",
+      "name": "Supremo",
+      "url": "https://www.supremocontrol.com",
+      "pricingUrl": "https://www.supremocontrol.com/pricing/",
+      "cat": "remote-support",
+      "desc": "Lightweight remote desktop control priced per concurrent connection.",
+      "model": "quote"
+    },
+    {
+      "slug": "parsec",
+      "name": "Parsec for Teams",
+      "url": "https://parsec.app",
+      "pricingUrl": "https://parsec.app/pricing",
+      "cat": "remote-support",
+      "desc": "Ultra-low-latency remote workstation streaming for creative and engineering teams.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Teams",
+        "annualMonthly": 30.0,
+        "monthlyRate": 35.0,
+        "note": "$30/user/mo annual or $35 monthly. Warp individual $8.33/$9.99; Enterprise $45 annual.",
+        "sourceUrl": "https://parsec.app/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "dameware",
+      "name": "SolarWinds Dameware",
+      "url": "https://www.dameware.com",
+      "pricingUrl": "https://www.dameware.com/pricing",
+      "cat": "remote-support",
+      "desc": "On-premise and cloud remote support built for Windows IT admins.",
+      "model": "quote"
+    },
+    {
+      "slug": "isl-online",
+      "name": "ISL Online",
+      "url": "https://www.islonline.com",
+      "pricingUrl": "https://www.islonline.com/us/en/pricing/",
+      "cat": "remote-support",
+      "desc": "Cloud or self-hosted remote desktop licensed per concurrent session.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_tech",
+        "planName": "Standard Cloud",
+        "annualMonthly": 34.9,
+        "monthlyRate": 34.9,
+        "note": "$418.80/yr per concurrent user. Starter Cloud $16.90/mo (1 user/10 dev), Premium $54.90/mo.",
+        "sourceUrl": "https://www.islonline.com/us/en/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "chrome-rd",
+      "name": "Chrome Remote Desktop",
+      "url": "https://remotedesktop.google.com",
+      "pricingUrl": "https://remotedesktop.google.com",
+      "cat": "remote-support",
+      "desc": "Free Google browser-based remote desktop tool for simple device access.",
+      "model": "quote"
+    },
+    {
+      "slug": "nomachine",
+      "name": "NoMachine",
+      "url": "https://www.nomachine.com",
+      "pricingUrl": "https://www.nomachine.com/pricing",
+      "cat": "remote-support",
+      "desc": "High-performance remote desktop server for Linux, Windows, and macOS.",
+      "model": "quote"
+    },
+    {
+      "slug": "getscreen",
+      "name": "Getscreen.me",
+      "url": "https://getscreen.me",
+      "pricingUrl": "https://getscreen.me/pricing/",
+      "cat": "remote-support",
+      "desc": "Browser-based remote desktop access and attended support with free tier.",
+      "model": "quote"
+    },
+    {
+      "slug": "helpwire",
+      "name": "HelpWire",
+      "url": "https://www.helpwire.app",
+      "pricingUrl": "https://www.helpwire.app",
+      "cat": "remote-support",
+      "desc": "Simple cross-platform on-demand remote support client.",
+      "model": "quote"
+    },
+    {
+      "slug": "dwservice",
+      "name": "DWService",
+      "url": "https://www.dwservice.net",
+      "pricingUrl": "https://www.dwservice.net/en/home.html",
+      "cat": "remote-support",
+      "desc": "Free open-source-backed browser remote access for servers and desktops.",
+      "model": "quote"
+    },
+    {
+      "slug": "jump-desktop",
+      "name": "Jump Desktop",
+      "url": "https://jumpdesktop.com",
+      "pricingUrl": "https://jumpdesktop.com/teams/",
+      "cat": "remote-support",
+      "desc": "Fast Fluid remote desktop built for macOS, Windows, and iPad teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "screens",
+      "name": "Edovia Screens",
+      "url": "https://edovia.com/en/screens/",
+      "pricingUrl": "https://edovia.com/en/screens/",
+      "cat": "remote-support",
+      "desc": "Apple-focused remote desktop client for Mac and iPad IT access.",
+      "model": "quote"
+    },
+    {
+      "slug": "rustdesk-pro",
+      "name": "RustDesk Pro",
+      "url": "https://rustdesk.com",
+      "pricingUrl": "https://rustdesk.com/pricing/",
+      "cat": "remote-support",
+      "desc": "Self-hosted commercial edition of RustDesk with SSO, audit logs, and web console.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic Self-Hosting Pro",
+        "annualMonthly": 23.88,
+        "monthlyRate": 23.88,
+        "bands": [
+          {
+            "upTo": 100,
+            "annualMonthly": 23.88,
+            "monthlyRate": 23.88
+          }
+        ],
+        "note": "Billed annually; includes 10 login users & 100 devices. Individual $11.88/mo; extra user $1.20, extra device $0.12.",
+        "sourceUrl": "https://rustdesk.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "bomgar-fixmeit",
+      "name": "FixMe.IT",
+      "url": "https://fixme.it",
+      "pricingUrl": "https://fixme.it/pricing",
+      "cat": "remote-support",
+      "desc": "Unattended and attended remote support desktop app for helpdesks.",
+      "model": "quote"
+    },
+    {
+      "slug": "netop",
+      "name": "Impero Connect",
+      "url": "https://www.imperosoftware.com",
+      "pricingUrl": "https://www.imperosoftware.com",
+      "cat": "remote-support",
+      "desc": "Enterprise secure remote access across retail POS and endpoints.",
+      "model": "quote"
+    },
+    {
+      "slug": "thinlinc",
+      "name": "Cendio ThinLinc",
+      "url": "https://www.cendio.com",
+      "pricingUrl": "https://www.cendio.com/thinlinc/how-to-buy/",
+      "cat": "remote-support",
+      "desc": "Linux remote desktop server free for up to 10 concurrent users.",
+      "model": "quote"
+    },
+    {
+      "slug": "deskroll",
+      "name": "DeskRoll",
+      "url": "https://deskroll.com",
+      "pricingUrl": "https://deskroll.com/pricing/",
+      "cat": "remote-support",
+      "desc": "Zero-install browser remote desktop support billed per technician.",
+      "model": "quote"
+    },
+    {
+      "slug": "tailscale",
+      "name": "Tailscale",
+      "url": "https://tailscale.com",
+      "pricingUrl": "https://tailscale.com/pricing",
+      "cat": "zero-trust-access",
+      "desc": "Zero-config WireGuard mesh VPN for teams, servers, and private access.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Standard",
+        "annualMonthly": 8.0,
+        "monthlyRate": 8.0,
+        "freeUpTo": 6,
+        "freeTier": true,
+        "note": "Personal Free up to 6 users. Standard $8/user/mo; Plus/Enterprise tiers ($18/user/mo tier).",
+        "sourceUrl": "https://tailscale.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "twingate",
+      "name": "Twingate",
+      "url": "https://www.twingate.com",
+      "pricingUrl": "https://www.twingate.com/pricing",
+      "cat": "zero-trust-access",
+      "desc": "Modern zero-trust network access (ZTNA) replacing legacy corporate VPNs.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Teams",
+        "annualMonthly": 5.0,
+        "monthlyRate": 5.0,
+        "freeTier": true,
+        "note": "Free Starter tier. Teams $5/user/mo annual; Business $10/user/mo annual ($12 monthly).",
+        "sourceUrl": "https://www.twingate.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "netbird",
+      "name": "NetBird",
+      "url": "https://netbird.io",
+      "pricingUrl": "https://netbird.io/pricing",
+      "cat": "zero-trust-access",
+      "desc": "Open-source WireGuard zero-trust mesh VPN with cloud and self-hosted tiers.",
+      "model": "quote"
+    },
+    {
+      "slug": "nordlayer",
+      "name": "NordLayer",
+      "url": "https://nordlayer.com",
+      "pricingUrl": "https://nordlayer.com/pricing/",
+      "cat": "zero-trust-access",
+      "desc": "Business VPN, dedicated gateways, and zero-trust network access.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Lite",
+        "annualMonthly": 8.0,
+        "monthlyRate": 8.0,
+        "minUsers": 5,
+        "note": "5-user minimum, billed annually (save 20%). Core $11 and Premium $14 (+$40/mo dedicated IP gateway).",
+        "sourceUrl": "https://nordlayer.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "perimeter81",
+      "name": "Harmony SASE",
+      "url": "https://www.perimeter81.com",
+      "pricingUrl": "https://www.perimeter81.com/pricing",
+      "cat": "zero-trust-access",
+      "desc": "Cloud-delivered zero-trust access and SD-WAN SASE security.",
+      "model": "quote"
+    },
+    {
+      "slug": "cloudflare-zt",
+      "name": "Cloudflare Zero Trust",
+      "url": "https://www.cloudflare.com/zero-trust/",
+      "pricingUrl": "https://www.cloudflare.com/plans/zero-trust-services/",
+      "cat": "zero-trust-access",
+      "desc": "ZTNA, SWG, and private tunneling free for up to 50 users.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Pay-as-you-go",
+        "annualMonthly": 7.0,
+        "monthlyRate": 7.0,
+        "freeUpTo": 50,
+        "freeTier": true,
+        "note": "Free forever up to 50 users; $7/user/mo thereafter.",
+        "sourceUrl": "https://www.cloudflare.com/plans/zero-trust-services/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "zscaler",
+      "name": "Zscaler Private Access",
+      "url": "https://www.zscaler.com",
+      "pricingUrl": "https://www.zscaler.com",
+      "cat": "zero-trust-access",
+      "desc": "Enterprise cloud zero-trust network access platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "teleport",
+      "name": "Teleport",
+      "url": "https://goteleport.com",
+      "pricingUrl": "https://goteleport.com/pricing/",
+      "cat": "zero-trust-access",
+      "desc": "Identity-native infrastructure access for SSH, Kubernetes, databases, and apps.",
+      "model": "quote"
+    },
+    {
+      "slug": "openvpn-cloud",
+      "name": "OpenVPN CloudConnexa",
+      "url": "https://openvpn.net/cloud-vpn/",
+      "pricingUrl": "https://openvpn.net/cloud-vpn/pricing/",
+      "cat": "zero-trust-access",
+      "desc": "Managed business VPN and zero-trust access free for 3 connections.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "CloudConnexa Essential",
+        "annualMonthly": 7.0,
+        "monthlyRate": 7.0,
+        "minUsers": 10,
+        "note": "$70/mo billed yearly for 10 seats ($7/seat/mo); Premium $9.50/seat/mo ($95/mo).",
+        "sourceUrl": "https://openvpn.net/cloud-vpn/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "enclave",
+      "name": "Enclave",
+      "url": "https://enclave.io",
+      "pricingUrl": "https://enclave.io/pricing",
+      "cat": "zero-trust-access",
+      "desc": "Zero-trust overlay networking without open firewall ports.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_device",
+        "planName": "Enclave Agent",
+        "annualMonthly": 7.33,
+        "monthlyRate": 8.0,
+        "note": "$7.33/enrolled system/mo billed annually or $8.00 monthly MSRP.",
+        "sourceUrl": "https://enclave.io/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "strongdm",
+      "name": "strongDM",
+      "url": "https://www.strongdm.com",
+      "pricingUrl": "https://www.strongdm.com/pricing",
+      "cat": "zero-trust-access",
+      "desc": "Zero-trust privileged access management for servers, DBs, and clusters.",
+      "model": "quote"
+    },
+    {
+      "slug": "cyberark",
+      "name": "CyberArk Workforce",
+      "url": "https://www.cyberark.com",
+      "pricingUrl": "https://www.cyberark.com",
+      "cat": "zero-trust-access",
+      "desc": "Enterprise privileged access management and identity security.",
+      "model": "quote"
+    },
+    {
+      "slug": "pritunl-cloud",
+      "name": "Pritunl",
+      "url": "https://pritunl.com",
+      "pricingUrl": "https://pritunl.com/pricing",
+      "cat": "zero-trust-access",
+      "desc": "Enterprise distributed OpenVPN and WireGuard server.",
+      "model": "quote"
+    },
+    {
+      "slug": "zerotier",
+      "name": "ZeroTier",
+      "url": "https://www.zerotier.com",
+      "pricingUrl": "https://www.zerotier.com/pricing/",
+      "cat": "zero-trust-access",
+      "desc": "Global software-defined LAN free for up to 10 devices.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Essential / Scale",
+        "annualMonthly": 18.0,
+        "monthlyRate": 18.0,
+        "bands": [
+          {
+            "upTo": 10,
+            "annualMonthly": 18.0,
+            "monthlyRate": 18.0
+          },
+          {
+            "upTo": 50,
+            "annualMonthly": 98.0,
+            "monthlyRate": 98.0
+          },
+          {
+            "upTo": 100,
+            "annualMonthly": 179.0,
+            "monthlyRate": 179.0
+          },
+          {
+            "upTo": 250,
+            "annualMonthly": 449.0,
+            "monthlyRate": 449.0
+          },
+          {
+            "upTo": 500,
+            "annualMonthly": 899.0,
+            "monthlyRate": 899.0
+          }
+        ],
+        "note": "Essential $18/mo (10 dev + $2/extra). Scale $179/mo (100 dev + $1.80/extra). Bands computed from published overage.",
+        "sourceUrl": "https://www.zerotier.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "todyl",
+      "name": "Todyl",
+      "url": "https://www.todyl.com",
+      "pricingUrl": "https://www.todyl.com",
+      "cat": "zero-trust-access",
+      "desc": "All-in-one SASE, SIEM, and endpoint security platform for MSPs.",
+      "model": "quote"
+    },
+    {
+      "slug": "wireguard-mgr",
+      "name": "Defguard",
+      "url": "https://defguard.net",
+      "pricingUrl": "https://defguard.net/pricing/",
+      "cat": "zero-trust-access",
+      "desc": "Enterprise WireGuard VPN with hardware 2FA and SSO identity.",
+      "model": "quote"
+    },
+    {
+      "slug": "firezone-cloud",
+      "name": "Firezone",
+      "url": "https://www.firezone.dev",
+      "pricingUrl": "https://www.firezone.dev/pricing",
+      "cat": "zero-trust-access",
+      "desc": "Open-core WireGuard zero-trust access platform built in Rust.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Team",
+        "annualMonthly": 4.17,
+        "monthlyRate": 4.17,
+        "note": "$50/seat/yr ($4.17/mo equiv.) billed annually; Enterprise tier $80/seat/yr ($6.67/mo).",
+        "sourceUrl": "https://www.firezone.dev/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "pomerium",
+      "name": "Pomerium",
+      "url": "https://www.pomerium.com",
+      "pricingUrl": "https://www.pomerium.com/pricing",
+      "cat": "zero-trust-access",
+      "desc": "Identity-aware reverse proxy for zero-trust web and SSH access.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Zero Business",
+        "annualMonthly": 7.0,
+        "monthlyRate": 7.0,
+        "freeTier": true,
+        "note": "Personal Free tier. Zero Business $7/user/mo billed annually.",
+        "sourceUrl": "https://www.pomerium.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "1password-biz",
+      "name": "1Password Business",
+      "url": "https://1password.com",
+      "pricingUrl": "https://1password.com/pricing/business/",
+      "cat": "password-managers",
+      "desc": "Enterprise password manager, shared vaults, SSO unlock, and device trust.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Business",
+        "annualMonthly": 8.99,
+        "monthlyRate": 8.99,
+        "note": "Billed annually ($107.88/yr). Teams Starter Pack flat $24.95/mo for 10 users ($2.49/user).",
+        "sourceUrl": "https://1password.com/pricing/business",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "bitwarden-biz",
+      "name": "Bitwarden Teams",
+      "url": "https://bitwarden.com",
+      "pricingUrl": "https://bitwarden.com/pricing/business/",
+      "cat": "password-managers",
+      "desc": "Open-source password manager with cloud and self-hosted business tiers.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Teams",
+        "annualMonthly": 4.0,
+        "monthlyRate": 4.0,
+        "note": "$4/user/mo billed annually. Enterprise $6/user/mo billed annually.",
+        "sourceUrl": "https://bitwarden.com/pricing/business/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "keeper-biz",
+      "name": "Keeper Business",
+      "url": "https://www.keepersecurity.com",
+      "pricingUrl": "https://www.keepersecurity.com/business-pricing.html",
+      "cat": "password-managers",
+      "desc": "Zero-knowledge password manager, secrets vault, and privileged access.",
+      "model": "quote"
+    },
+    {
+      "slug": "lastpass-biz",
+      "name": "LastPass Business",
+      "url": "https://www.lastpass.com",
+      "pricingUrl": "https://www.lastpass.com/pricing/business",
+      "cat": "password-managers",
+      "desc": "Cloud password manager with SSO, MFA, and team sharing policies.",
+      "model": "quote"
+    },
+    {
+      "slug": "proton-pass-biz",
+      "name": "Proton Pass Business",
+      "url": "https://proton.me/business/pass",
+      "pricingUrl": "https://proton.me/business/pass",
+      "cat": "password-managers",
+      "desc": "End-to-end encrypted Swiss team password manager with aliases.",
+      "model": "quote"
+    },
+    {
+      "slug": "roboform-biz",
+      "name": "RoboForm Business",
+      "url": "https://www.roboform.com",
+      "pricingUrl": "https://www.roboform.com/business/pricing",
+      "cat": "password-managers",
+      "desc": "Multi-platform team password manager with role permissions and SSO.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Business",
+        "annualMonthly": 3.33,
+        "monthlyRate": 3.33,
+        "note": "$3.33/user/mo billed annually with multi-year discounts available.",
+        "sourceUrl": "https://www.roboform.com/pricing-business",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "enpass-biz",
+      "name": "Enpass Business",
+      "url": "https://www.enpass.io",
+      "pricingUrl": "https://www.enpass.io/business/pricing/",
+      "cat": "password-managers",
+      "desc": "Local-first business password manager syncing via your own cloud.",
+      "model": "quote"
+    },
+    {
+      "slug": "zoho-vault",
+      "name": "Zoho Vault",
+      "url": "https://www.zoho.com/vault/",
+      "pricingUrl": "https://www.zoho.com/vault/pricing.html",
+      "cat": "password-managers",
+      "desc": "Team password manager integrated with Zoho directory and SSO.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Standard",
+        "annualMonthly": 0.9,
+        "monthlyRate": 0.9,
+        "freeTier": true,
+        "note": "Free personal tier. Standard $0.90, Professional $4.50, Enterprise $7.20 per user/mo billed annually.",
+        "sourceUrl": "https://www.zoho.com/vault/pricing.html",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "pleasant-ps",
+      "name": "Pleasant Password Server",
+      "url": "https://pleasantpasswords.com",
+      "pricingUrl": "https://pleasantpasswords.com/pricing",
+      "cat": "password-managers",
+      "desc": "KeePass-compatible enterprise self-hosted password server.",
+      "model": "quote"
+    },
+    {
+      "slug": "team-password",
+      "name": "TeamPassword",
+      "url": "https://teampassword.com",
+      "pricingUrl": "https://teampassword.com/pricing/",
+      "cat": "password-managers",
+      "desc": "Simple shared password manager built for agencies and small teams.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Standard",
+        "annualMonthly": 2.41,
+        "monthlyRate": 2.41,
+        "minUsers": 3,
+        "note": "3-user minimum. Business tier $5.25/user/mo.",
+        "sourceUrl": "https://teampassword.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "passwork",
+      "name": "Passwork",
+      "url": "https://passwork.pro",
+      "pricingUrl": "https://passwork.pro/pricing/",
+      "cat": "password-managers",
+      "desc": "Self-hosted corporate password vault with Active Directory sync.",
+      "model": "quote"
+    },
+    {
+      "slug": "psono-cloud",
+      "name": "Psono",
+      "url": "https://psono.com",
+      "pricingUrl": "https://psono.com/pricing",
+      "cat": "password-managers",
+      "desc": "Open-source self-hosted enterprise password manager with zero knowledge.",
+      "model": "quote"
+    },
+    {
+      "slug": "manageengine-pmp",
+      "name": "ManageEngine Password Manager Pro",
+      "url": "https://www.manageengine.com/products/passwordmanagerpro/",
+      "pricingUrl": "https://www.manageengine.com/products/passwordmanagerpro/pricing.html",
+      "cat": "password-managers",
+      "desc": "Enterprise privileged password vault and session recording.",
+      "model": "quote"
+    },
+    {
+      "slug": "secret-server",
+      "name": "Delinea Secret Server",
+      "url": "https://delinea.com",
+      "pricingUrl": "https://delinea.com",
+      "cat": "password-managers",
+      "desc": "Enterprise privileged access management and password vaulting.",
+      "model": "quote"
+    },
+    {
+      "slug": "one-login",
+      "name": "OneLogin",
+      "url": "https://www.onelogin.com",
+      "pricingUrl": "https://www.onelogin.com/pricing",
+      "cat": "password-managers",
+      "desc": "Enterprise SSO, MFA, and workforce password management suite.",
+      "model": "quote"
+    },
+    {
+      "slug": "passpack",
+      "name": "Passpack",
+      "url": "https://www.passpack.com",
+      "pricingUrl": "https://www.passpack.com/pricing/",
+      "cat": "password-managers",
+      "desc": "Encrypted business password vault with granular permission sharing.",
+      "model": "quote"
+    },
+    {
+      "slug": "msecure",
+      "name": "mSecure",
+      "url": "https://www.msecure.com",
+      "pricingUrl": "https://www.msecure.com/pricing",
+      "cat": "password-managers",
+      "desc": "Cross-platform password vault with team sharing and flexible sync.",
+      "model": "freemium",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Teams",
+        "annualMonthly": 19.9,
+        "monthlyRate": 19.9,
+        "freeTier": true,
+        "note": "Teams $19.90/mo paid annually. Individual Essentials $1.66/mo, Premium $2.49/mo.",
+        "sourceUrl": "https://www.msecure.com/plans",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "kaseya-itglue",
+      "name": "IT Glue",
+      "url": "https://www.itglue.com",
+      "pricingUrl": "https://www.itglue.com",
+      "cat": "rmm-patching",
+      "desc": "Cloud IT documentation and encrypted password platform for MSPs.",
+      "model": "quote"
+    },
+    {
+      "slug": "liongard",
+      "name": "Liongard",
+      "url": "https://www.liongard.com",
+      "pricingUrl": "https://www.liongard.com",
+      "cat": "rmm-patching",
+      "desc": "Automated IT configuration tracking and drift alerts for MSPs.",
+      "model": "quote"
+    },
+    {
+      "slug": "veeam-endpoint",
+      "name": "Veeam",
+      "url": "https://www.veeam.com",
+      "pricingUrl": "https://www.veeam.com/pricing-calculator.html",
+      "cat": "rmm-patching",
+      "desc": "Enterprise backup, disaster recovery, and endpoint protection suite.",
+      "model": "quote"
+    },
+    {
+      "slug": "acronis-cyber",
+      "name": "Acronis Cyber Protect",
+      "url": "https://www.acronis.com",
+      "pricingUrl": "https://www.acronis.com/en-us/products/cyber-protect/",
+      "cat": "rmm-patching",
+      "desc": "Integrated endpoint backup, patching, and anti-malware for MSPs.",
+      "model": "quote"
+    },
+    {
+      "slug": "bitdefender-gz",
+      "name": "Bitdefender GravityZone",
+      "url": "https://www.bitdefender.com/en-us/business/",
+      "pricingUrl": "https://www.bitdefender.com/en-us/business/pricing",
+      "cat": "rmm-patching",
+      "desc": "Business endpoint security and patch add-on for managed fleets.",
+      "model": "quote"
+    },
+    {
+      "slug": "malwarebytes-oneview",
+      "name": "ThreatDown",
+      "url": "https://www.threatdown.com",
+      "pricingUrl": "https://www.threatdown.com/pricing/",
+      "cat": "rmm-patching",
+      "desc": "Endpoint detection, patching, and remediation for SMB IT teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "crowdstrike-go",
+      "name": "CrowdStrike Falcon Go",
+      "url": "https://www.crowdstrike.com",
+      "pricingUrl": "https://www.crowdstrike.com/en-us/pricing/",
+      "cat": "rmm-patching",
+      "desc": "Next-gen SMB endpoint protection sold per device.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_device",
+        "planName": "Falcon Go",
+        "annualMonthly": 5.0,
+        "monthlyRate": 5.0,
+        "note": "$59.99/device/yr ($5/mo equiv.) billed annually. Pro $99.99/yr, Enterprise $184.99/yr.",
+        "sourceUrl": "https://www.crowdstrike.com/en-us/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "assetsonar",
+      "name": "AssetSonar",
+      "url": "https://ezo.io/assetsonar/",
+      "pricingUrl": "https://ezo.io/assetsonar/pricing/",
+      "cat": "mdm-uem",
+      "desc": "IT asset management integrating with Jamf, Kandji, Intune, and Zendesk.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_device",
+        "planName": "ITAM Core",
+        "annualMonthly": 0.75,
+        "monthlyRate": 0.75,
+        "note": "$0.75/asset/mo billed annually; Patch Management add-on $0.42/asset/mo.",
+        "sourceUrl": "https://ezo.io/assetsonar/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "kolide",
+      "name": "Kolide by 1Password",
+      "url": "https://www.kolide.com",
+      "pricingUrl": "https://www.kolide.com/pricing",
+      "cat": "mdm-uem",
+      "desc": "User-focused device trust and cross-platform endpoint compliance.",
+      "model": "quote"
+    },
+    {
+      "slug": "screenleap",
+      "name": "Screenleap",
+      "url": "https://www.screenleap.com",
+      "pricingUrl": "https://www.screenleap.com/pricing",
+      "cat": "remote-support",
+      "desc": "Instant browser screen sharing and lightweight remote control.",
+      "model": "freemium",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic",
+        "annualMonthly": 15.0,
+        "monthlyRate": 15.0,
+        "freeTier": true,
+        "note": "Free 40 min/day tier. Basic $15/mo, Pro $31/mo.",
+        "sourceUrl": "https://www.screenleap.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "setapp-teams",
+      "name": "MacStadium",
+      "url": "https://www.macstadium.com",
+      "pricingUrl": "https://www.macstadium.com/pricing",
+      "cat": "mdm-uem",
+      "desc": "Dedicated macOS cloud build and device fleet infrastructure.",
+      "model": "quote"
+    },
+    {
+      "slug": "workspot",
+      "name": "Workspot",
+      "url": "https://www.workspot.com",
+      "pricingUrl": "https://www.workspot.com",
+      "cat": "remote-support",
+      "desc": "Enterprise cloud desktop and workstation streaming platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "kasm-cloud",
+      "name": "Kasm Workspaces",
+      "url": "https://kasmweb.com",
+      "pricingUrl": "https://kasmweb.com/pricing",
+      "cat": "remote-support",
+      "desc": "Containerized browser-based remote desktops and app streaming.",
+      "model": "quote"
+    },
+    {
+      "slug": "guacamole-glyph",
+      "name": "Keeper Connection Manager",
+      "url": "https://www.keepersecurity.com/connection-manager.html",
+      "pricingUrl": "https://www.keepersecurity.com/business-pricing.html",
+      "cat": "remote-support",
+      "desc": "Agentless browser gateway for RDP, SSH, and VNC remote access.",
+      "model": "quote"
+    },
+    {
+      "slug": "termius-teams",
+      "name": "Termius",
+      "url": "https://termius.com",
+      "pricingUrl": "https://termius.com/pricing",
+      "cat": "remote-support",
+      "desc": "Cross-platform SSH client with team vaults and encrypted sync.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_tech",
+        "planName": "Team",
+        "annualMonthly": 20.0,
+        "monthlyRate": 20.0,
+        "freeTier": true,
+        "note": "$20/seat/mo billed annually; Pro $10/mo, Business $30/seat/mo. Free Starter available.",
+        "sourceUrl": "https://termius.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "royal-ts",
+      "name": "Royal TS",
+      "url": "https://www.royalapps.com",
+      "pricingUrl": "https://www.royalapps.com/ts/win/buy",
+      "cat": "remote-support",
+      "desc": "Cross-platform remote connection manager for RDP, SSH, and VNC.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_tech",
+        "planName": "Desktop Individual",
+        "annualMonthly": 6.58,
+        "monthlyRate": 6.58,
+        "note": "$79/year ($6.58/mo equiv.) per user. Single-site license $1,349/yr.",
+        "sourceUrl": "https://my.royalapps.com/shop/products",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "mremoteng-alt",
+      "name": "Mobatek MobaXterm",
+      "url": "https://mobaxterm.mobatek.net",
+      "pricingUrl": "https://mobaxterm.mobatek.net/download.html",
+      "cat": "remote-support",
+      "desc": "Windows remote computing toolbox with SSH, RDP, VNC, and X11.",
+      "model": "quote"
+    },
+    {
+      "slug": "securecrt",
+      "name": "VanDyke SecureCRT",
+      "url": "https://www.vandyke.com",
+      "pricingUrl": "https://www.vandyke.com/pricing/index.html",
+      "cat": "remote-support",
+      "desc": "Cross-platform SSH, Telnet, and serial terminal client. Perpetual new license starts at $119 one-time per user.",
+      "model": "quote"
+    },
+    {
+      "slug": "netgate-pfsense-plus",
+      "name": "Netgate pfSense Plus",
+      "url": "https://www.netgate.com",
+      "pricingUrl": "https://www.netgate.com/pfsense-plus-software/how-to-buy",
+      "cat": "zero-trust-access",
+      "desc": "Commercial firewall and VPN router software for branch offices.",
+      "model": "quote"
+    },
+    {
+      "slug": "paloalto-prisma",
+      "name": "Palo Alto Prisma Access",
+      "url": "https://www.paloaltonetworks.com/sase/access",
+      "pricingUrl": "https://www.paloaltonetworks.com",
+      "cat": "zero-trust-access",
+      "desc": "Enterprise cloud-delivered SASE and zero-trust remote access.",
+      "model": "quote"
+    },
+    {
+      "slug": "netskope",
+      "name": "Netskope Private Access",
+      "url": "https://www.netskope.com",
+      "pricingUrl": "https://www.netskope.com",
+      "cat": "zero-trust-access",
+      "desc": "Cloud security and ZTNA platform for hybrid remote access.",
+      "model": "quote"
+    },
+    {
+      "slug": "fortinet-ztna",
+      "name": "FortiClient EMS",
+      "url": "https://www.fortinet.com",
+      "pricingUrl": "https://www.fortinet.com",
+      "cat": "zero-trust-access",
+      "desc": "Endpoint telemetry, VPN, and ZTNA management for Fortinet fleets.",
+      "model": "quote"
+    },
+    {
+      "slug": "cyolo",
+      "name": "Cyolo PRO",
+      "url": "https://cyolo.io",
+      "pricingUrl": "https://cyolo.io",
+      "cat": "zero-trust-access",
+      "desc": "Zero-trust remote privileged access for IT and OT environments.",
+      "model": "quote"
+    },
+    {
+      "slug": "cerby",
+      "name": "Cerby",
+      "url": "https://www.cerby.com",
+      "pricingUrl": "https://www.cerby.com",
+      "cat": "password-managers",
+      "desc": "Access automation for shared apps that lack SSO or SCIM.",
+      "model": "quote"
+    },
+    {
+      "slug": "padloc",
+      "name": "Padloc",
+      "url": "https://padloc.app",
+      "pricingUrl": "https://padloc.app/pricing/",
+      "cat": "password-managers",
+      "desc": "Open-source encrypted password manager for small teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "heylogin",
+      "name": "heylogin",
+      "url": "https://www.heylogin.com",
+      "pricingUrl": "https://www.heylogin.com/pricing",
+      "cat": "password-managers",
+      "desc": "Passwordless European business password manager unlocked by phone.",
+      "model": "quote"
+    },
+    {
+      "slug": "keeper-secrets",
+      "name": "Teampass",
+      "url": "https://teampass.net",
+      "pricingUrl": "https://teampass.net",
+      "cat": "password-managers",
+      "desc": "Collaborative self-hosted PHP password manager for IT teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "rustdesk",
+      "name": "RustDesk",
+      "url": "https://rustdesk.com",
+      "pricingUrl": "https://github.com/rustdesk/rustdesk",
+      "cat": "remote-support",
+      "desc": "Open-source cross-platform remote desktop software with self-hosted relay.",
+      "model": "oss",
+      "repo": "rustdesk/rustdesk",
+      "stars": 137442,
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-24",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (AGPL-3.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (AGPL-3.0, 137,442 GitHub stars, last push 2026-12-24). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/rustdesk/rustdesk",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "vaultwarden",
+      "name": "Vaultwarden",
+      "url": "https://github.com/dani-garcia/vaultwarden",
+      "pricingUrl": "https://github.com/dani-garcia/vaultwarden",
+      "cat": "password-managers",
+      "desc": "Lightweight Rust Bitwarden-compatible self-hosted password vault server.",
+      "model": "oss",
+      "repo": "dani-garcia/vaultwarden",
+      "stars": 73255,
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-24",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (AGPL-3.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (AGPL-3.0, 73,255 GitHub stars, last push 2026-12-24). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/dani-garcia/vaultwarden",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "headscale",
+      "name": "Headscale",
+      "url": "https://github.com/juanfont/headscale",
+      "pricingUrl": "https://github.com/juanfont/headscale",
+      "cat": "zero-trust-access",
+      "desc": "Self-hosted open-source implementation of the Tailscale control server.",
+      "model": "oss",
+      "repo": "juanfont/headscale",
+      "stars": 47317,
+      "license": "BSD-3-Clause",
+      "pushedAt": "2026-12-24",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (BSD-3-Clause)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (BSD-3-Clause, 47,317 GitHub stars, last push 2026-12-24). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/juanfont/headscale",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "sunshine",
+      "name": "Sunshine",
+      "url": "https://sunshine.lizardbyte.dev",
+      "pricingUrl": "https://github.com/SunshineStream/Sunshine",
+      "cat": "remote-support",
+      "desc": "Self-hosted low-latency remote desktop and game-stream host.",
+      "model": "oss",
+      "repo": "LizardByte/Sunshine",
+      "stars": 45403,
+      "license": "GPL-3.0",
+      "pushedAt": "2026-12-25",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (GPL-3.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (GPL-3.0, 45,403 GitHub stars, last push 2026-12-25). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/SunshineStream/Sunshine",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "tailscale-oss",
+      "name": "Tailscale OSS",
+      "url": "https://tailscale.com",
+      "pricingUrl": "https://github.com/tailscale/tailscale",
+      "cat": "zero-trust-access",
+      "desc": "Open-source Tailscale WireGuard client and mesh networking engine.",
+      "model": "oss",
+      "repo": "tailscale/tailscale",
+      "stars": 41596,
+      "license": "BSD-3-Clause",
+      "pushedAt": "2026-12-23",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (BSD-3-Clause)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (BSD-3-Clause, 41,596 GitHub stars, last push 2026-12-23). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/tailscale/tailscale",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "netbird-oss",
+      "name": "NetBird OSS",
+      "url": "https://netbird.io",
+      "pricingUrl": "https://github.com/netbirdio/netbird",
+      "cat": "zero-trust-access",
+      "desc": "Open-source WireGuard zero-trust mesh VPN and access control platform.",
+      "model": "oss",
+      "repo": "netbirdio/netbird",
+      "stars": 32070,
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-24",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (AGPL-3.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (AGPL-3.0, 32,070 GitHub stars, last push 2026-12-24). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/netbirdio/netbird",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "keepassxc",
+      "name": "KeePassXC",
+      "url": "https://keepassxc.org/",
+      "pricingUrl": "https://github.com/keepassxreboot/keepassxc",
+      "cat": "password-managers",
+      "desc": "Cross-platform local-first encrypted password manager using KeePass format.",
+      "model": "oss",
+      "repo": "keepassxreboot/keepassxc",
+      "stars": 30845,
+      "license": "GPL-2.0",
+      "pushedAt": "2026-12-23",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (GPL-2.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (GPL-2.0, 30,845 GitHub stars, last push 2026-12-23). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/keepassxreboot/keepassxc",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "osquery",
+      "name": "osquery",
+      "url": "https://osquery.io",
+      "pricingUrl": "https://github.com/osquery/osquery",
+      "cat": "mdm-uem",
+      "desc": "SQL-powered operating system instrumentation and endpoint analytics agent.",
+      "model": "oss",
+      "repo": "osquery/osquery",
+      "stars": 23912,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-24",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (Apache-2.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (Apache-2.0, 23,912 GitHub stars, last push 2026-12-24). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/osquery/osquery",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "teleport-oss",
+      "name": "Teleport OSS",
+      "url": "https://goteleport.com",
+      "pricingUrl": "https://github.com/gravitational/teleport",
+      "cat": "zero-trust-access",
+      "desc": "Open-source identity-native zero-trust access for SSH, K8s, and DBs.",
+      "model": "oss",
+      "repo": "gravitational/teleport",
+      "stars": 21224,
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-11",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (AGPL-3.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (AGPL-3.0, 21,224 GitHub stars, last push 2026-12-11). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/gravitational/teleport",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "bitwarden-oss",
+      "name": "Bitwarden Server",
+      "url": "https://bitwarden.com",
+      "pricingUrl": "https://github.com/bitwarden/server",
+      "cat": "password-managers",
+      "desc": "Official open-source Bitwarden backend for self-hosted password vaults.",
+      "model": "oss",
+      "repo": "bitwarden/server",
+      "stars": 20912,
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-24",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (AGPL-3.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (AGPL-3.0, 20,912 GitHub stars, last push 2026-12-24). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/bitwarden/server",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "openvpn-oss",
+      "name": "OpenVPN",
+      "url": "https://github.com/OpenVPN/openvpn",
+      "pricingUrl": "https://github.com/OpenVPN/openvpn",
+      "cat": "zero-trust-access",
+      "desc": "Widely deployed open-source TLS/SSL VPN server and client.",
+      "model": "oss",
+      "repo": "OpenVPN/openvpn",
+      "stars": 15030,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-24",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (Apache-2.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (Apache-2.0, 15,030 GitHub stars, last push 2026-12-24). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/OpenVPN/openvpn",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "novnc",
+      "name": "noVNC",
+      "url": "https://novnc.com",
+      "pricingUrl": "https://github.com/novnc/noVNC",
+      "cat": "remote-support",
+      "desc": "Browser-based HTML5 VNC client library and remote desktop app.",
+      "model": "oss",
+      "repo": "novnc/noVNC",
+      "stars": 14314,
+      "license": "MPL-2.0",
+      "pushedAt": "2026-12-16",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (MPL-2.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (MPL-2.0, 14,314 GitHub stars, last push 2026-12-16). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/novnc/noVNC",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "firezone-oss",
+      "name": "Firezone OSS",
+      "url": "https://www.firezone.dev",
+      "pricingUrl": "https://github.com/firezone/firezone",
+      "cat": "zero-trust-access",
+      "desc": "Open-source zero-trust remote access platform built on WireGuard and Rust.",
+      "model": "oss",
+      "repo": "firezone/firezone",
+      "stars": 9229,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-24",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (Apache-2.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (Apache-2.0, 9,229 GitHub stars, last push 2026-12-24). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/firezone/firezone",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "meshcentral",
+      "name": "MeshCentral",
+      "url": "https://meshcentral.com",
+      "pricingUrl": "https://github.com/Ylianst/MeshCentral",
+      "cat": "rmm-patching",
+      "desc": "Full open-source web-based remote computer management and RMM server.",
+      "model": "oss",
+      "repo": "Ylianst/MeshCentral",
+      "stars": 7966,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-23",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (Apache-2.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (Apache-2.0, 7,966 GitHub stars, last push 2026-12-23). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/Ylianst/MeshCentral",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "fleetdm-oss",
+      "name": "Fleet OSS",
+      "url": "https://fleetdm.com",
+      "pricingUrl": "https://github.com/fleetdm/fleet",
+      "cat": "mdm-uem",
+      "desc": "Open-source device management platform built on osquery for macOS, Windows, and Linux.",
+      "model": "oss",
+      "repo": "fleetdm/fleet",
+      "stars": 7434,
+      "license": "MIT",
+      "pushedAt": "2026-12-25",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (MIT)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (MIT, 7,434 GitHub stars, last push 2026-12-25). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/fleetdm/fleet",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "xrdp",
+      "name": "xrdp",
+      "url": "https://github.com/neutrinolabs/xrdp",
+      "pricingUrl": "https://github.com/neutrinolabs/xrdp",
+      "cat": "remote-support",
+      "desc": "Open-source RDP server providing graphical remote login for Linux desktops.",
+      "model": "oss",
+      "repo": "neutrinolabs/xrdp",
+      "stars": 6816,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-24",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (Apache-2.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (Apache-2.0, 6,816 GitHub stars, last push 2026-12-24). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/neutrinolabs/xrdp",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "kasmvnc",
+      "name": "KasmVNC",
+      "url": "https://github.com/kasmtech/KasmVNC",
+      "pricingUrl": "https://github.com/kasmtech/KasmVNC",
+      "cat": "remote-support",
+      "desc": "Modern web-native VNC server for high-performance remote desktops.",
+      "model": "oss",
+      "repo": "kasmtech/KasmVNC",
+      "stars": 5435,
+      "license": "GPL-2.0",
+      "pushedAt": "2026-12-20",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (GPL-2.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (GPL-2.0, 5,435 GitHub stars, last push 2026-12-20). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/kasmtech/KasmVNC",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "pomerium-oss",
+      "name": "Pomerium OSS",
+      "url": "https://www.pomerium.com",
+      "pricingUrl": "https://github.com/pomerium/pomerium",
+      "cat": "zero-trust-access",
+      "desc": "Open-source identity-aware zero-trust access proxy.",
+      "model": "oss",
+      "repo": "pomerium/pomerium",
+      "stars": 5153,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-25",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (Apache-2.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (Apache-2.0, 5,153 GitHub stars, last push 2026-12-25). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/pomerium/pomerium",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "velociraptor",
+      "name": "Velociraptor",
+      "url": "https://docs.velociraptor.app/",
+      "pricingUrl": "https://github.com/Velocidex/velociraptor",
+      "cat": "rmm-patching",
+      "desc": "Open-source endpoint visibility, monitoring, and DFIR collection tool.",
+      "model": "oss",
+      "repo": "Velocidex/velociraptor",
+      "stars": 4645,
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-24",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (AGPL-3.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (AGPL-3.0, 4,645 GitHub stars, last push 2026-12-24). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/Velocidex/velociraptor",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "openziti",
+      "name": "OpenZiti",
+      "url": "https://openziti.io",
+      "pricingUrl": "https://github.com/openziti/ziti",
+      "cat": "zero-trust-access",
+      "desc": "Open-source programmable zero-trust overlay networking SDK and fabric.",
+      "model": "oss",
+      "repo": "openziti/ziti",
+      "stars": 4587,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-24",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (Apache-2.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (Apache-2.0, 4,587 GitHub stars, last push 2026-12-24). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/openziti/ziti",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "guacamole",
+      "name": "Apache Guacamole",
+      "url": "https://guacamole.apache.org/",
+      "pricingUrl": "https://github.com/apache/guacamole-server",
+      "cat": "remote-support",
+      "desc": "Clientless open-source remote desktop gateway for VNC, RDP, and SSH.",
+      "model": "oss",
+      "repo": "apache/guacamole-server",
+      "stars": 4092,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-15",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (Apache-2.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (Apache-2.0, 4,092 GitHub stars, last push 2026-12-15). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/apache/guacamole-server",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "micromdm",
+      "name": "MicroMDM",
+      "url": "https://micromdm.io",
+      "pricingUrl": "https://github.com/micromdm/micromdm",
+      "cat": "mdm-uem",
+      "desc": "Open-source headless Apple MDM server built in Go.",
+      "model": "oss",
+      "repo": "micromdm/micromdm",
+      "stars": 2718,
+      "license": "MIT",
+      "pushedAt": "2026-11-16",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (MIT)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (MIT, 2,718 GitHub stars, last push 2026-11-16). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/micromdm/micromdm",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "remmina",
+      "name": "Remmina",
+      "url": "https://github.com/FreeRDP/Remmina",
+      "pricingUrl": "https://github.com/FreeRDP/Remmina",
+      "cat": "remote-support",
+      "desc": "Open-source Linux remote desktop client for RDP, VNC, SSH, and SPICE.",
+      "model": "oss",
+      "repo": "FreeRDP/Remmina",
+      "stars": 2596,
+      "license": "GPL-2.0",
+      "pushedAt": "2026-02-08",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (GPL-2.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (GPL-2.0, 2,596 GitHub stars, last push 2026-02-08). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/FreeRDP/Remmina",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "freeipa",
+      "name": "FreeIPA",
+      "url": "https://github.com/freeipa/freeipa",
+      "pricingUrl": "https://github.com/freeipa/freeipa",
+      "cat": "mdm-uem",
+      "desc": "Open-source integrated Linux identity, LDAP, Kerberos, and policy suite.",
+      "model": "oss",
+      "repo": "freeipa/freeipa",
+      "stars": 1311,
+      "license": "GPL-3.0",
+      "pushedAt": "2026-12-17",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (GPL-3.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (GPL-3.0, 1,311 GitHub stars, last push 2026-12-17). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/freeipa/freeipa",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "nanomdm",
+      "name": "NanoMDM",
+      "url": "https://github.com/micromdm/nanomdm",
+      "pricingUrl": "https://github.com/micromdm/nanomdm",
+      "cat": "mdm-uem",
+      "desc": "Minimalist open-source Apple MDM protocol server in Go.",
+      "model": "oss",
+      "repo": "micromdm/nanomdm",
+      "stars": 755,
+      "license": "MIT",
+      "pushedAt": "2026-12-22",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (MIT)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (MIT, 755 GitHub stars, last push 2026-12-22). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/micromdm/nanomdm",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "hmdm-oss",
+      "name": "Headwind MDM OSS",
+      "url": "https://h-mdm.com",
+      "pricingUrl": "https://github.com/h-mdm/hmdm-server",
+      "cat": "mdm-uem",
+      "desc": "Open-source self-hosted Android MDM server and web console.",
+      "model": "oss",
+      "repo": "h-mdm/hmdm-server",
+      "stars": 586,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-22",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (Apache-2.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (Apache-2.0, 586 GitHub stars, last push 2026-12-22). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/h-mdm/hmdm-server",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "psono-oss",
+      "name": "Psono Server",
+      "url": "https://psono.com/",
+      "pricingUrl": "https://github.com/psono/psono-server",
+      "cat": "password-managers",
+      "desc": "Open-source zero-knowledge team password manager backend.",
+      "model": "oss",
+      "repo": "psono/psono-server",
+      "stars": 115,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-18",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (Apache-2.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (Apache-2.0, 115 GitHub stars, last push 2026-12-18). Hosting and maintenance billed separately.",
+        "sourceUrl": "https://github.com/psono/psono-server",
+        "verifiedDate": "2026-12-25"
+      }
+    }
+  ]
+}

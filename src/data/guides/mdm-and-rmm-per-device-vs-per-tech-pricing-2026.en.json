@@ -1,0 +1,265 @@
+{
+  "slug": "mdm-and-rmm-per-device-vs-per-tech-pricing-2026",
+  "title": "MDM and RMM Pricing in 2026: Per-Device vs Per-Technician Crossover",
+  "subtitle": "All 23 verified 2026 USD commercial rate cards across MDM/UEM, RMM, patching, IT documentation, and SMB endpoint protection with worked break-even math at 10, 25, 50, 100, 250, and 500 devices.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational budgeting reference only. Figures reflect published vendor pricing pages verified on 2026-12-25 in USD before taxes, onboarding fees, regional currency adjustments, or negotiated volume quotes. This guide is not a cybersecurity audit, compliance certification, procurement mandate, tax opinion, or legal advice. Always verify live pricing, included modules, and contract terms directly on each vendor's official pricing page before purchasing.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Why Billing Units Flip Your IT Budget",
+      "paragraphs": [
+        "Endpoint management and IT operations software rarely fail budget reviews because of headline list price. Budgets break because teams compare a $1.00 per-device patching plan against a $99.00 per-technician RMM bundle without modeling how headcount and device count grow at different speeds.",
+        "Across FleetCormorant's verified 2026 catalog of 23 commercial and freemium tools in MDM/UEM (13 products) and RMM/Patching (10 products), vendors use four distinct billing units: per-device, per-user (or seat), per-technician, and flat endpoint-tier bands. Each model rewards a different fleet profile.",
+        "Per-device pricing starts lowest when a small IT desk manages 10 to 50 endpoints, especially with free allowances such as Level's first 10 free devices or Swif.ai's 2 free users. Per-technician pricing flips ahead once a lean IT team manages roughly 50 to 130 devices per technician, depending on the tool pair and annual versus monthly billing cycle."
+      ],
+      "bullets": [
+        "Per-device billing (e.g., Jamf Pro, Hexnode, Scalefusion, SimpleMDM, Esper, Mambo EMM, Trio, Headwind MDM, Fleet, AssetSonar, Automox, Level, Itarian, PDQ Connect, CrowdStrike Falcon Go): scales linearly with fleet size after any free allowance or minimum device floor.",
+        "Per-user billing (e.g., Electric, Swif.ai): ties spend to employee headcount rather than hardware count. Attractive when employees carry both a laptop and a phone, costly if many shared kiosks exist without distinct employee logins.",
+        "Per-technician billing (e.g., Gorelo, Syncro, Hudu): decouples software cost from endpoint growth. Ideal for MSPs and lean internal IT teams with high device-to-technician ratios.",
+        "Flat endpoint bands (e.g., ManageEngine Patch Manager Plus Cloud, Patch My PC Enterprise): charge a fixed annual or monthly step up to a device ceiling (such as 50, 100, 250, 500, or 1,000 devices), creating low effective unit prices just below each tier ceiling and sharp jumps right after crossing it."
+      ]
+    },
+    {
+      "heading": "Complete 2026 MDM & UEM Commercial Rate Cards (13 Products)",
+      "paragraphs": [
+        "The table below covers every commercial and freemium product in the FleetCormorant MDM/UEM catalog verified on 2026-12-25. Published rates are shown as monthly equivalents on annual billing alongside month-to-month pricing where separately listed. Note that AssetSonar is an IT asset management (ITAM) layer integrating with MDMs rather than a standalone Apple or Android MDM replacement, and Swif.ai and Electric price by employee user seat rather than managed device.",
+        "Several vendors enforce minimum device counts that dramatically raise effective cost for very small fleets. Jamf Pro's 25-device minimum makes a 10-Mac startup pay the same $331.25/month annual equivalent as a 25-Mac company. Hexnode's 15-device minimum similarly locks a 10-device fleet into a $33.00/month bill."
+      ],
+      "table": {
+        "headers": [
+          "Product",
+          "Entry Plan",
+          "Billing Unit",
+          "Annual ($/mo eq.)",
+          "Monthly ($/mo)",
+          "Minimum / Free",
+          "Higher Tiers & Scope Notes"
+        ],
+        "rows": [
+          ["Jamf Pro", "Jamf for Mac", "Per device", "$13.25", "$13.25", "25-device min", "Billed annually; Jamf for Mobile listed at $6.08/device/mo annual."],
+          ["Jamf Now", "Jamf Now", "Per device", "$4.00", "$4.00", "See note (3 free)", "Catalog rate card starts at $4/device/mo; catalog description notes 3 free devices for small teams (verify live allowance)."],
+          ["Hexnode UEM", "Pro MDM Essentials", "Per device", "$2.20", "$2.20", "15-device min", "Billed annually (10% annual discount); includes 2 technicians. Enterprise $3.20, Ultimate $4.70."],
+          ["Scalefusion", "Essential", "Per device", "$2.00", "$2.00", "None listed", "$24/device billed annually ($2/mo eq.). Growth $3.50, Business $5.00, Enterprise $6.00."],
+          ["SimpleMDM", "Standard", "Per device", "$2.50", "$2.50", "None listed", "Billed annually (save 18% vs monthly); includes hosted Munki integration."],
+          ["Esper", "Genesis", "Per device", "$2.00", "$2.00", "None listed", "Dedicated Android, kiosk, and edge focus. Bridge $4/device/mo, Architect $6/device/mo."],
+          ["Mambo EMM", "Basic", "Per device", "$0.99", "$0.99", "None listed", "Android Enterprise MDM. Standard $1.49, Advanced $2.49 per device/mo."],
+          ["Trio", "Essentials", "Per device", "$5.00", "$6.00", "None listed", "Annual $60/device/yr ($5/mo) vs $6/mo. Secure $8/$10, Pro $11/$14."],
+          ["Swif.ai", "Standard", "Per user", "$5.50", "$5.50", "2 users free", "Free forever for 2 users (1 device each). Paid yearly $5.50/seat/mo; Growth $11/seat/mo."],
+          ["Electric", "Pro (MDM + Automation)", "Per user", "$25.00", "$25.00", "Free asset tier", "Free asset-tracking tier $0/user/mo; Essentials $10/user/mo (SaaS apps); Pro $25/user/mo (MDM)."],
+          ["Headwind MDM", "Cloud", "Per device", "$1.58", "$1.58", "None listed", "$19/device/yr ($1.58/mo equiv.). Self-hosted Premium perpetual license is $2,990 one-time."],
+          ["Fleet", "Premium", "Per device", "$7.00", "$7.00", "Open-source Free", "Open-source Free tier ($0/host/mo). Premium $7/host/mo billed annually across macOS, Linux, and Windows."],
+          ["AssetSonar", "ITAM Core", "Per device", "$0.75", "$0.75", "None listed", "ITAM layer integrating with Jamf, Kandji, Intune, and Zendesk. Patch Management add-on $0.42/asset/mo."]
+        ]
+      }
+    },
+    {
+      "heading": "Complete 2026 RMM, Patching & Companion Ops Rate Cards (10 Products)",
+      "paragraphs": [
+        "The RMM and patching category contains three functionally different layers that procurement teams should separate before comparing prices. First are full RMM and MSP bundles (Syncro, Gorelo, Level, Itarian) that cover monitoring, remote tasks, or PSA workflows. Second are dedicated patching platforms (Automox, ManageEngine Patch Manager Plus Cloud, PDQ Deploy & Connect, Patch My PC). Third are adjacent operational tools listed inside the same category budget: Hudu for IT documentation and password storage, and CrowdStrike Falcon Go for SMB endpoint protection.",
+        "Annual billing produces steep savings in this category, especially for per-technician MSP tools. Gorelo drops from $149/tech/mo month-to-month to $99/tech/mo billed annually (a $50/tech/mo or $600/tech/yr spread). Syncro drops from $159/tech/mo monthly to $129/tech/mo annually (a $30/tech/mo or $360/tech/yr spread)."
+      ],
+      "table": {
+        "headers": [
+          "Product",
+          "Entry Plan",
+          "Billing Unit",
+          "Annual ($/mo eq.)",
+          "Monthly ($/mo)",
+          "Minimum / Free",
+          "Higher Tiers & Scope Notes"
+        ],
+        "rows": [
+          ["Automox", "OS Patching", "Per device", "$1.00", "$1.00", "Annual commit", "$1/endpoint/mo with annual commitment; full automation bundle is custom quote."],
+          ["Level", "All-Inclusive RMM", "Per device", "$2.00", "$2.00", "First 10 free", "First 10 devices free, then $2/device/mo with every feature included and zero contracts."],
+          ["Itarian", "ITarian Device RMM", "Per device", "$1.04", "$1.25", "Free entry tier", "1–99 devices: $12.50/yr ($1.04/mo) or $1.25/mo. Volume tiers drop to $0.95/mo at 1,000+ devices."],
+          ["Gorelo", "Full Platform Access", "Per tech", "$99.00", "$149.00", "None listed", "PSA + RMM + docs per technician. PSA-only $59/$79; single-client $39/$49."],
+          ["Syncro", "Core Plan", "Per tech", "$129.00", "$159.00", "None listed", "Combined RMM + PSA per technician. Team plan $179 annual / $209 monthly."],
+          ["Hudu", "Standard", "Per tech", "$27.00", "$27.00", "No minimums", "Self-hosted IT docs, password vault, and asset tracking. Billed annually (10% annual savings)."],
+          ["ManageEngine Patch Manager Plus", "Patch Manager Plus Cloud", "Flat tier", "$28.75–$653.75", "$34.50–$784.50", "Free up to 25", "Includes 1 tech: 50=$345/yr, 100=$595/yr, 250=$1,195/yr, 500=$2,145/yr, 1,000=$3,795/yr, 2,500=$7,845/yr."],
+          ["PDQ Deploy & Connect", "PDQ Connect Basic", "Per device", "$1.00", "$1.00", "100-device min", "$12/device/yr ($1/mo equiv.), 100-device min ($1,200/yr). Plus $18/yr, Premium $28/yr."],
+          ["Patch My PC", "Enterprise", "Flat tier", "$291.67–$583.33", "$291.67–$583.33", "1,000-device floor", "$3.50/device/yr starting at $3,500/yr (up to 1,000 devices). 1,001–2,000 band $583.33/mo. Plus $5/device/yr ($5,000/yr min)."],
+          ["CrowdStrike Falcon Go", "Falcon Go", "Per device", "$5.00", "$5.00", "None listed", "SMB endpoint protection (not RMM patching): $59.99/device/yr ($5/mo eq.). Pro $99.99/yr, Enterprise $184.99/yr."]
+        ]
+      }
+    },
+    {
+      "heading": "Worked MDM / UEM Monthly Budget Matrix (10 to 500 Devices)",
+      "paragraphs": [
+        "All figures below represent estimated monthly software spend on annual billing, assuming one employee user per managed device where a vendor bills per user (Swif.ai and Electric). Minimum device commitments and Swif.ai's 2-user free allowance are applied exactly as FleetCormorant's catalog estimator calculates them.",
+        "To obtain annual cash outlay, multiply each monthly figure by 12. For Headwind MDM, note that the catalog stores $1.58/device/mo as the rounded monthly equivalent of $19/device/year (exact annual charge at 100 devices is $1,900/yr, versus $158.00 × 12 = $1,896.00/yr from rounded display). For Jamf Now, the table reflects the flat $4.00/device/mo rate card; if Jamf's 3-free-device small-business allowance applies to your tenant, subtract $12.00/month ($144/year) from each column (for example, $28.00/mo at 10 devices and $88.00/mo at 25 devices)."
+      ],
+      "table": {
+        "headers": [
+          "Product (Unit)",
+          "10 Devices",
+          "25 Devices",
+          "50 Devices",
+          "100 Devices",
+          "250 Devices",
+          "500 Devices"
+        ],
+        "rows": [
+          ["Jamf Pro (per device, min 25)", "$331.25", "$331.25", "$662.50", "$1,325.00", "$3,312.50", "$6,625.00"],
+          ["Jamf Now (per device)", "$40.00", "$100.00", "$200.00", "$400.00", "$1,000.00", "$2,000.00"],
+          ["Hexnode UEM (per device, min 15)", "$33.00", "$55.00", "$110.00", "$220.00", "$550.00", "$1,100.00"],
+          ["Scalefusion (per device)", "$20.00", "$50.00", "$100.00", "$200.00", "$500.00", "$1,000.00"],
+          ["SimpleMDM (per device)", "$25.00", "$62.50", "$125.00", "$250.00", "$625.00", "$1,250.00"],
+          ["Esper (per device)", "$20.00", "$50.00", "$100.00", "$200.00", "$500.00", "$1,000.00"],
+          ["Mambo EMM (per device)", "$9.90", "$24.75", "$49.50", "$99.00", "$247.50", "$495.00"],
+          ["Trio (per device, annual)", "$50.00", "$125.00", "$250.00", "$500.00", "$1,250.00", "$2,500.00"],
+          ["Swif.ai (per user, 2 free)", "$44.00", "$126.50", "$264.00", "$539.00", "$1,364.00", "$2,739.00"],
+          ["Electric Pro (per user)", "$250.00", "$625.00", "$1,250.00", "$2,500.00", "$6,250.00", "$12,500.00"],
+          ["Headwind MDM Cloud ($1.58 eq.)", "$15.80", "$39.50", "$79.00", "$158.00", "$395.00", "$790.00"],
+          ["Fleet Premium (per host)", "$70.00", "$175.00", "$350.00", "$700.00", "$1,750.00", "$3,500.00"],
+          ["AssetSonar ITAM Core (add-on)", "$7.50", "$18.75", "$37.50", "$75.00", "$187.50", "$375.00"]
+        ]
+      }
+    },
+    {
+      "heading": "Worked RMM & Patching Monthly Budget Matrix (Fixed 3-Tech Desk, 10 to 500 Devices)",
+      "paragraphs": [
+        "Holding technician count constant at 3 technicians isolates the crossover dynamic between per-device, flat-tier, and per-technician billing. All numbers below use annual billing monthly equivalents. If your organization scales technicians alongside device count (for example, 1 tech at 10 devices, 2 at 25, 3 at 50–100, 4 at 250, and 5 at 500), Gorelo annual cost becomes $99.00, $198.00, $297.00, $297.00, $396.00, and $495.00/mo, while Syncro Core annual cost becomes $129.00, $258.00, $387.00, $387.00, $516.00, and $645.00/mo.",
+        "Notice how flat-tier and minimum-floor pricing behave at the extremes. At 10 devices, PDQ Connect Basic costs $100.00/mo because of its 100-device floor, and Patch My PC Enterprise costs $291.67/mo ($3,500/yr) because its smallest tier covers up to 1,000 devices. At 500 devices, Patch My PC delivers an effective $0.58/device/mo, beating Automox ($1.00/device/mo) and Level ($1.96/device/mo effective after 10 free). Also note that Itarian lists a volume drop to $0.95/mo at 1,000+ devices; tiers between 100 and 999 are modeled here at the published $1.04/mo annual rate card because intermediate volume breakpoints are not published in the catalog."
+      ],
+      "table": {
+        "headers": [
+          "Product (Unit, 3 Techs)",
+          "10 Devices",
+          "25 Devices",
+          "50 Devices",
+          "100 Devices",
+          "250 Devices",
+          "500 Devices"
+        ],
+        "rows": [
+          ["Level (per device, 10 free)", "$0.00", "$30.00", "$80.00", "$180.00", "$480.00", "$980.00"],
+          ["Automox OS Patching (per device)", "$10.00", "$25.00", "$50.00", "$100.00", "$250.00", "$500.00"],
+          ["Itarian Device RMM (annual)", "$10.40", "$26.00", "$52.00", "$104.00", "$260.00", "$520.00"],
+          ["Gorelo Full (3 techs, annual)", "$297.00", "$297.00", "$297.00", "$297.00", "$297.00", "$297.00"],
+          ["Syncro Core (3 techs, annual)", "$387.00", "$387.00", "$387.00", "$387.00", "$387.00", "$387.00"],
+          ["ManageEngine PMP Cloud (1 tech incl.)", "$28.75", "$28.75", "$28.75", "$49.58", "$99.58", "$178.75"],
+          ["PDQ Connect Basic (min 100)", "$100.00", "$100.00", "$100.00", "$100.00", "$250.00", "$500.00"],
+          ["Patch My PC Enterprise (flat ≤1,000)", "$291.67", "$291.67", "$291.67", "$291.67", "$291.67", "$291.67"],
+          ["Hudu Standard (3 techs docs add-on)", "$81.00", "$81.00", "$81.00", "$81.00", "$81.00", "$81.00"],
+          ["CrowdStrike Falcon Go (security add-on)", "$50.00", "$125.00", "$250.00", "$500.00", "$1,250.00", "$2,500.00"]
+        ]
+      }
+    },
+    {
+      "heading": "Exact Break-Even Math: When Per-Technician Beats Per-Device",
+      "paragraphs": [
+        "Every per-device versus per-technician crossover reduces to a single linear equation. Let T be your technician count and D be your total managed devices. For Level (first 10 devices free, then $2.00/device/mo), monthly cost is 2 × (D − 10) for D > 10. Setting that equal to Gorelo Full annual ($99 × T) gives D = 49.5 × T + 10. Setting it equal to Syncro Core annual ($129 × T) gives D = 64.5 × T + 10.",
+        "For Automox OS Patching ($1.00/device/mo annual), break-even against Gorelo annual is simply 99 devices per technician, and against Syncro Core annual is 129 devices per technician. Remember that Automox is dedicated OS patching whereas Gorelo and Syncro bundle RMM plus PSA (and docs in Gorelo), so beating Automox on pure license dollars means you also receive PSA ticketing in the same bill."
+      ],
+      "table": {
+        "headers": [
+          "Technicians (T)",
+          "Level > Gorelo (Annual)",
+          "Level > Gorelo (Monthly)",
+          "Level > Syncro (Annual)",
+          "Level > Syncro (Monthly)",
+          "Automox > Gorelo (Annual)",
+          "Itarian > Gorelo (Annual)"
+        ],
+        "rows": [
+          ["1 tech", "60+ devices (59.5)", "85+ devices (84.5)", "75+ devices (74.5)", "90+ devices (89.5)", "100+ devices (99.0)", "96+ devices (95.2)"],
+          ["2 techs", "110+ devices (109.0)", "160+ devices (159.0)", "140+ devices (139.0)", "170+ devices (169.0)", "199+ devices (198.0)", "191+ devices (190.4)"],
+          ["3 techs", "159+ devices (158.5)", "234+ devices (233.5)", "204+ devices (203.5)", "249+ devices (248.5)", "298+ devices (297.0)", "286+ devices (285.6)"],
+          ["4 techs", "209+ devices (208.0)", "309+ devices (308.0)", "269+ devices (268.0)", "329+ devices (328.0)", "397+ devices (396.0)", "381+ devices (380.8)"],
+          ["5 techs", "258+ devices (257.5)", "383+ devices (382.5)", "333+ devices (332.5)", "408+ devices (407.5)", "496+ devices (495.0)", "477+ devices (476.0)"]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Math Walkthrough: Annual vs Monthly, Perpetual & Stacked Budgets",
+      "paragraphs": [
+        "Three recurring procurement decisions deserve explicit arithmetic beyond base monthly rate cards: annual-versus-monthly commitment penalties, perpetual self-hosted buyouts, and realistic multi-layer stacks that combine MDM, patching, documentation, and endpoint protection.",
+        "First, compare month-to-month flexibility versus annual billing at 100 devices and 3 technicians. On Trio Essentials, paying monthly ($6.00) instead of annual ($5.00) costs $600.00/mo vs $500.00/mo — an extra $1,200.00/year. On Itarian Device RMM, $1.25/mo vs $1.04/mo annual adds $252.00/year. On Gorelo Full Platform Access for 3 technicians, $149.00/mo vs $99.00/mo annual adds $1,800.00/year ($447.00 vs $297.00/mo). On Syncro Core for 3 technicians, $159.00/mo vs $129.00/mo annual adds $1,080.00/year ($477.00 vs $387.00/mo). On ManageEngine Patch Manager Plus Cloud (100-device band, 1 tech included), $59.50/mo vs $49.58/mo annual adds roughly $119.00/year ($714.00/yr vs $595.00/yr published annual price).",
+        "Second, calculate perpetual buyout break-even on Headwind MDM. Headwind lists Cloud at $19/device/year ($1.58/mo equiv.) and self-hosted Premium at a $2,990 one-time perpetual fee. Ignoring VPS hosting, backups, and engineering time, Year 1 break-even occurs at $2,990 ÷ $19 = 157.4 devices (158+ devices). Over a 3-year software license horizon ($57/device total cloud spend), break-even drops to $2,990 ÷ $57 = 52.5 devices (53+ devices). If server administration costs even $150/month ($1,800/yr), add that recurring labor back before declaring perpetual cheaper.",
+        "Third, test a realistic layered stack at 100 devices and 3 technicians (annual billing): an SMB Apple fleet choosing SimpleMDM ($250.00/mo) + Level RMM ($180.00/mo) + Hudu Docs ($81.00/mo) + CrowdStrike Falcon Go ($500.00/mo) totals $1,011.00/mo ($12,132.00/yr). Swapping Level for Gorelo Full at 250 devices and 4 technicians trims RMM/PSA spend from $480.00/mo (Level: 240 × $2) down to $396.00/mo (Gorelo: 4 × $99) — saving $1,008.00/yr before counting PSA ticketing and built-in docs. At 500 devices and 5 technicians, Level costs $980.00/mo ($11,760.00/yr) vs Gorelo at $495.00/mo ($5,940.00/yr) — a $5,820.00/yr gap, and Syncro Core ($645.00/mo, $7,740.00/yr) still undercuts Level by $4,020.00/yr."
+      ]
+    },
+    {
+      "heading": "Minimum Commitments, Free Thresholds & Scope Caveats",
+      "paragraphs": [
+        "Hidden billing rules often matter more than a $0.50 difference in unit price. Before issuing a purchase order, audit each candidate against the published constraints verified in FleetCormorant's catalog."
+      ],
+      "bullets": [
+        "Jamf Pro (25-device min): $331.25/mo annual floor for Mac ($13.25 × 25). Compare against Jamf Now ($4/device/mo, catalog desc notes 3 free devices) or SimpleMDM ($2.50/device/mo with hosted Munki) if you run fewer than 25 Macs.",
+        "Hexnode UEM (15-device min): $33.00/mo annual floor ($2.20 × 15) and includes 2 technicians on Pro MDM Essentials. Higher tiers jump to $3.20 (Enterprise) and $4.70 (Ultimate).",
+        "PDQ Connect Basic (100-device min): $1,200/yr floor ($100.00/mo equiv. at $12/device/yr). Below 100 endpoints, ManageEngine Patch Manager Plus Cloud (free up to 25; $345/yr for 50) or Automox ($1/endpoint/mo) avoids paying for unused seats.",
+        "Patch My PC Enterprise ($3,500/yr floor): Covers up to 1,000 devices ($291.67/mo equiv. at $3.50/device/yr). Below ~292 devices, $3,500/yr exceeds Automox ($1/device/mo = $12/device/yr). Plus tier starts at $5,000/yr ($5/device/yr).",
+        "ManageEngine Patch Manager Plus Cloud (1 tech included): Published annual bands ($345 for 50, $595 for 100, $1,195 for 250, $2,145 for 500, $3,795 for 1,000) cover 1 technician license; confirm additional technician charges before quoting multi-admin teams.",
+        "Level (first 10 free) & Swif.ai (2 users free): Free entry tiers lower small-fleet bills sharply. Above 10 devices Level charges $2/device/mo flat on all remaining endpoints with no contract; Swif.ai scales at $5.50/seat/mo annual ($11 on Growth).",
+        "Fleet (open-source Free vs $7/host/mo Premium) & Electric (free asset tracking vs $10 Essentials vs $25 Pro): Confirm which features sit behind the paid tier. Fleet's open-source osquery visibility is $0 license; Electric's $25/user/mo Pro tier adds MDM + automation beyond $10 SaaS app management.",
+        "Scope mismatch warning: AssetSonar ($0.75 ITAM + $0.42 patch add-on), Hudu ($27/user/mo IT docs), and CrowdStrike Falcon Go ($59.99/device/yr endpoint protection) complement an MDM or RMM rather than replacing it."
+      ]
+    },
+    {
+      "heading": "Choosing the Right Licensing Model by Fleet Stage",
+      "paragraphs": [
+        "Match your purchasing model to both current headcount and 18-month growth trajectory so you avoid painful migrations halfway through an annual contract."
+      ],
+      "bullets": [
+        "10–24 devices, 1–2 IT admins: Start with free thresholds or zero-minimum per-device plans — Level ($0 at 10 devices, $30/mo at 25), ManageEngine Patch Manager Plus Cloud (free up to 25), SimpleMDM ($25–$62.50/mo for Apple), or Mambo EMM / Esper / Scalefusion for Android kiosks.",
+        "25–99 devices, Apple-centric: Jamf Pro becomes eligible without paying idle minimum seats ($331.25/mo at 25 Macs, $662.50/mo at 50 Macs). Balance its deep macOS management against SimpleMDM ($62.50–$125.00/mo), Jamf Now ($100.00–$200.00/mo flat card), or Fleet Premium ($175.00–$350.00/mo) for mixed macOS/Linux/Windows visibility.",
+        "100–249 devices, lean 3-tech team: PDQ Connect hits its 100-device floor efficiently ($100.00/mo Basic). Watch the Level-vs-Gorelo crossover at 159 devices (3 techs, annual) and Level-vs-Syncro crossover at 204 devices (3 techs, annual). Consider locking annual pricing once workflows stabilize to capture Gorelo's $50/tech/mo and Syncro's $30/tech/mo savings.",
+        "250–500+ devices, MSP or lean internal IT (high device-to-tech ratio): Per-technician bundles (Gorelo $396–$495/mo for 4–5 techs; Syncro $516–$645/mo) and flat tiers (ManageEngine $99.58–$178.75/mo for 1 tech base; Patch My PC $291.67/mo up to 1,000 devices) yield dramatically lower effective cost per endpoint than linear per-device rates."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At how many devices does a per-technician RMM beat a per-device RMM?",
+      "a": "On published 2026 annual rates, Gorelo Full ($99/tech/mo) beats Level ($2/device/mo after 10 free devices) above 59.5 devices per technician plus the 10-device free allowance — meaning 60+ devices for 1 tech, 110+ for 2 techs, 159+ for 3 techs, and 258+ for 5 techs. Syncro Core ($129/tech/mo annual) crosses Level at 75+ devices for 1 tech, 140+ for 2 techs, 204+ for 3 techs, and 333+ for 5 techs."
+    },
+    {
+      "q": "Why does Jamf Pro show $331.25/month for a 10-Mac fleet?",
+      "a": "Jamf for Mac is listed at $13.25/device/month billed annually with a 25-device minimum commitment. Even if you only enroll 10 Macs, the minimum contract bills 25 seats (25 × $13.25 = $331.25/mo, or $3,975.00/yr). Smaller Apple teams often compare Jamf Now ($4/device/mo, catalog description notes 3 free devices) or SimpleMDM ($2.50/device/mo) until reaching 25+ Macs."
+    },
+    {
+      "q": "Should I compare Electric Pro and Swif.ai directly to per-device MDMs?",
+      "a": "Only after normalizing for devices per employee. Electric Pro ($25/user/mo) and Swif.ai Standard ($5.50/seat/mo annual after 2 free users) bill per user rather than per device. If each employee carries both a laptop and a phone, per-user pricing covers more hardware per dollar. If you manage shared retail kiosks without individual employee accounts, per-device MDMs like Scalefusion ($2), Esper ($2), or Mambo EMM ($0.99) usually cost less."
+    },
+    {
+      "q": "Are Hudu, AssetSonar, and CrowdStrike Falcon Go alternatives to RMM patching?",
+      "a": "No. Hudu ($27/user/mo annual) covers IT documentation, password vaults, and asset records. AssetSonar ($0.75/asset/mo ITAM Core plus $0.42/asset/mo Patch Management add-on) layers asset lifecycle tracking over existing MDMs like Jamf, Kandji, Intune, or Zendesk. CrowdStrike Falcon Go ($59.99/device/yr) provides SMB endpoint protection rather than general RMM monitoring or third-party app patching."
+    },
+    {
+      "q": "When does Headwind MDM's $2,990 perpetual self-hosted license pay off vs Cloud?",
+      "a": "Headwind MDM Cloud is $19/device/year ($1.58/mo catalog equivalent). On license fees alone, $2,990 ÷ $19 equals 157.4 devices in Year 1, or 52.5 devices over a 3-year horizon ($57/device total Cloud spend). Because self-hosting adds server bills, TLS upkeep, backups, and patching labor, factor in your realistic annual admin cost before choosing the perpetual license."
+    },
+    {
+      "q": "How big is the penalty for paying month-to-month instead of annually?",
+      "a": "Among tools with separate published monthly pricing in this catalog, Gorelo Full jumps 50.5% ($99 to $149/tech/mo, or +$1,800/yr for 3 techs), Syncro Core jumps 23.3% ($129 to $159/tech/mo, +$1,080/yr for 3 techs), Trio Essentials jumps 20% ($5 to $6/device/mo, +$1,200/yr at 100 devices), Itarian Device RMM jumps 20.2% ($1.04 to $1.25/device/mo, +$252/yr at 100 devices), and ManageEngine Patch Manager Plus Cloud jumps ~20% across bands (e.g., $49.58 to $59.50/mo at 100 devices)."
+    },
+    {
+      "q": "Does Patch My PC make financial sense for a 200-device company?",
+      "a": "Patch My PC Enterprise starts at $3,500/year ($291.67/mo equivalent) covering up to 1,000 devices ($3.50/device/yr at full utilization). At 200 devices, effective cost is $17.50/device/yr ($1.46/device/mo). Compare that against Automox OS Patching ($1.00/device/mo = $2,400/yr), PDQ Connect Basic ($12/device/yr = $2,400/yr, meets 100-device min), or ManageEngine Patch Manager Plus Cloud ($1,195/yr for up to 250 devices, 1 tech included), weighing whether Intune/ConfigMgr integration justifies the $1,100–$2,305 annual delta."
+    }
+  ],
+  "sources": [
+    { "label": "Jamf Pro & Jamf Now Official Pricing", "url": "https://www.jamf.com/pricing/" },
+    { "label": "Hexnode UEM Pricing", "url": "https://www.hexnode.com/pricing/uem/" },
+    { "label": "Scalefusion Pricing", "url": "https://scalefusion.com/pricing/" },
+    { "label": "SimpleMDM Pricing", "url": "https://simplemdm.com/pricing/" },
+    { "label": "Esper Pricing", "url": "https://www.esper.io/pricing" },
+    { "label": "Mambo EMM Pricing", "url": "https://mamboemm.com/pricing" },
+    { "label": "Trio Pricing", "url": "https://www.trio.so/pricing" },
+    { "label": "Swif.ai Pricing", "url": "https://www.swif.ai/pricing" },
+    { "label": "Electric Pricing", "url": "https://electric.ai/pricing" },
+    { "label": "Headwind MDM Pricing", "url": "https://h-mdm.com/pricing/" },
+    { "label": "Fleet Pricing", "url": "https://fleetdm.com/pricing" },
+    { "label": "AssetSonar Pricing", "url": "https://ezo.io/assetsonar/pricing/" },
+    { "label": "Automox Pricing", "url": "https://www.automox.com/pricing" },
+    { "label": "Level Pricing", "url": "https://level.io/pricing" },
+    { "label": "Itarian Pricing", "url": "https://www.itarian.com/pricing.php" },
+    { "label": "Gorelo Pricing", "url": "https://www.gorelo.io/pricing" },
+    { "label": "Syncro Pricing", "url": "https://syncrosecure.com/pricing/" },
+    { "label": "Hudu Pricing", "url": "https://www.hudu.com/pricing" },
+    { "label": "ManageEngine Patch Manager Plus Pricing", "url": "https://www.manageengine.com/patch-management/pricing.html" },
+    { "label": "PDQ Deploy & Connect Pricing", "url": "https://www.pdq.com/pricing/" },
+    { "label": "Patch My PC Pricing", "url": "https://patchmypc.com/pricing/" },
+    { "label": "CrowdStrike Falcon Go Pricing", "url": "https://www.crowdstrike.com/en-us/pricing/" }
+  ]
+}

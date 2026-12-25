@@ -1,0 +1,187 @@
+{
+  "slug": "remote-desktop-and-support-software-budget-2026",
+  "title": "Remote Desktop & Support Software Budgets in 2026",
+  "subtitle": "All 10 verified 2026 commercial rate cards plus VanDyke SecureCRT perpetual licensing, with worked budgets for solo IT, 3-tech, 5-tech, and 10-tech / 250-endpoint desks.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational budgeting reference only. Figures reflect published vendor pricing pages verified on 2026-12-25 in USD before taxes, self-hosting infrastructure, staff administration hours, upgrade maintenance fees, or negotiated quotes. This guide is not a cybersecurity audit, compliance certification, procurement mandate, tax opinion, or legal advice. Always confirm live seat rules, concurrency limits, and contract terms directly on each vendor's official pricing page before purchasing.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Four Remote Access Billing Models That Skew Budgets",
+      "paragraphs": [
+        "Remote desktop, IT helpdesk support, and SSH connection tools look interchangeable on feature checklists, yet their 2026 pricing models vary by more than 40× on a 250-endpoint company budget. Most procurement mistakes happen when teams mix up employee-seat remote access tools (priced per end user) with concurrent helpdesk tools (priced per active technician) or flat computer bundles.",
+        "Across FleetCormorant's verified 2026 remote-support catalog, 10 commercial and freemium rate cards — plus VanDyke SecureCRT's published perpetual license note — fall into four billing categories: per-technician (ScreenConnect, Zoho Assist, ISL Online, Termius, Royal TS), per-user workstation access (Splashtop, Parsec for Teams), flat-tier bundles (RemotePC, RustDesk Pro, Screenleap), and one-time perpetual licensing (VanDyke SecureCRT).",
+        "Two headline numbers anchor every desk review. For traditional attended and unattended helpdesks, Zoho Assist Standard ($10/tech/mo annual) and self-hosted RustDesk Pro ($23.88/mo base for 10 login users and 100 devices, plus published overages) set the low-cost floor, while ConnectWise ScreenConnect Standard ($47/concurrent tech/mo) and ISL Online Standard Cloud ($34.90/concurrent user/mo) anchor concurrent enterprise helpdesk desks. For high-frame-rate employee workstation streaming, Parsec Teams ($30/user/mo annual) and Splashtop Remote Access Pro ($8.25/user/mo annual) scale sharply when assigned to every employee rather than only IT staff."
+      ],
+      "bullets": [
+        "Per-technician / concurrent seat (ScreenConnect, Zoho Assist, ISL Online): scales with helpdesk staff count, not employee headcount. Best fit for reactive IT support desks and MSPs.",
+        "Per-user remote workstation access (Splashtop, Parsec for Teams): scales with every employee who logs into a remote workstation. Always check whether you are licensing IT technicians only or the entire workforce.",
+        "Flat-tier computer or plan bundles (RemotePC, RustDesk Pro, Screenleap): low entry cost up to a published computer cap (50 or 100 computers). Check overage rules and hosting duties before passing the cap.",
+        "SSH and connection managers (Termius, Royal TS, VanDyke SecureCRT): built for RDP, SSH, VNC, and serial administration rather than customer screen-sharing tickets. Perpetual SecureCRT ($119 one-time) and annual Royal TS ($79/yr) undercut cloud team subscriptions sharply over 3 years."
+      ]
+    },
+    {
+      "heading": "Complete 2026 Remote Support & Terminal Rate Cards (10 Commercial + SecureCRT)",
+      "paragraphs": [
+        "The table below lists every commercial and freemium product in FleetCormorant's remote-support catalog verified on 2026-12-25, plus VanDyke SecureCRT's published perpetual starting price from the catalog reference. Month-to-month pricing is shown separately wherever the vendor publishes a distinct monthly rate."
+      ],
+      "table": {
+        "headers": [
+          "Product",
+          "Entry / Featured Plan",
+          "Billing Unit",
+          "Annual ($/mo eq.)",
+          "Monthly ($/mo)",
+          "Included / Free Limits",
+          "Higher Tiers, Overages & Scope Notes"
+        ],
+        "rows": [
+          ["Splashtop", "Remote Access Pro", "Per user", "$8.25", "$8.25", "None listed", "$99/user/yr ($8.25/mo). Solo $6/mo ($72/yr); Performance $13/user/mo ($149/yr)."],
+          ["ConnectWise ScreenConnect", "Standard", "Per tech", "$47.00", "$47.00", "None listed", "$47/mo per concurrent tech billed annually. One (single license) $30/mo; Premium $57/mo."],
+          ["Zoho Assist", "Standard", "Per tech", "$10.00", "$10.00", "Free unattended tier", "$10/tech/mo billed annually; Professional $15/tech/mo; Enterprise $24/tech/mo."],
+          ["ISL Online", "Standard Cloud", "Per tech", "$34.90", "$34.90", "None listed", "$418.80/yr per concurrent user. Starter Cloud $16.90/mo (1 user / 10 devices); Premium $54.90/mo."],
+          ["Parsec for Teams", "Teams", "Per user", "$30.00", "$35.00", "None listed", "$30/user/mo annual or $35/mo. Warp individual $8.33/$9.99; Enterprise $45/user/mo annual."],
+          ["RemotePC", "Team / Enterprise", "Flat tier", "$18.72 / $37.47", "$24.96 / $49.96", "50 or 100 computers", "Team covers 50 computers ($18.72/mo ann, $24.96 mo); Enterprise covers 100 ($37.47 ann, $49.96 mo)."],
+          ["RustDesk Pro", "Basic Self-Hosting Pro", "Flat tier", "$23.88", "$23.88", "10 users / 100 devices", "Billed annually. Individual $11.88/mo. Published overage: extra user $1.20/mo, extra device $0.12/mo. Hosting separate."],
+          ["Termius", "Team", "Per tech", "$20.00", "$20.00", "Free Starter tier", "$20/seat/mo billed annually. Pro $10/mo; Business $30/seat/mo. SSH client with team vaults."],
+          ["Screenleap", "Basic", "Flat tier", "$15.00", "$15.00", "Free 40 min/day", "Browser screen sharing and lightweight remote control. Pro $31/mo. Confirm seat concurrency before team use."],
+          ["Royal TS", "Desktop Individual", "Per tech", "$6.58", "$6.58", "None listed", "$79/year ($6.58/mo eq.) per user. Single-site license $1,349/yr. RDP, SSH, and VNC manager."],
+          ["VanDyke SecureCRT", "Perpetual New License", "One-time / user", "$119 one-time", "N/A (perpetual)", "Catalog note (quote)", "SSH, Telnet, and serial terminal client. New perpetual license starts at $119 one-time per user."]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Annual Budgets Across Four Support Desk Sizes",
+      "paragraphs": [
+        "The matrix below models FleetCormorant's four standard remote-support desk profiles using annual billing (monthly equivalent shown, with annual total in parentheses). To keep employee-seat products transparent, Splashtop and Parsec show full employee-access spend (10, 50, 100, and 250 employees) with technician-seat-only equivalents noted right below in each cell when only IT staff hold seats.",
+        "Pay close attention to two tier ceilings at 250 endpoints. First, RustDesk Pro Basic Self-Hosting Pro includes 100 devices; the 10-tech / 250-endpoint cell adds published overage fees (150 extra devices × $0.12/mo = +$18.00/mo, reaching $41.88/mo or $502.56/yr before server costs). Second, RemotePC's published catalog bands cap at 100 computers (Enterprise at $37.47/mo annual); 250 computers exceed the single published tier and require vendor confirmation or stacked packs (three Enterprise packs would equal $112.41/mo mathematically if stackable, which is not a confirmed vendor quote)."
+      ],
+      "table": {
+        "headers": [
+          "Product (Billing Basis)",
+          "Solo IT (1t / 25d / 10e)",
+          "3-Tech Desk (3t / 50d / 50e)",
+          "5-Tech Desk (5t / 100d / 100e)",
+          "10-Tech Desk (10t / 250d / 250e)"
+        ],
+        "rows": [
+          ["Splashtop Pro (all employees)", "$82.50/mo ($990/yr) [1t: $8.25]", "$412.50/mo ($4,950/yr) [3t: $24.75]", "$825.00/mo ($9,900/yr) [5t: $41.25]", "$2,062.50/mo ($24,750/yr) [10t: $82.50]"],
+          ["ScreenConnect Standard (per tech)", "$47.00/mo ($564/yr) [One: $30]", "$141.00/mo ($1,692/yr)", "$235.00/mo ($2,820/yr)", "$470.00/mo ($5,640/yr)"],
+          ["Zoho Assist Standard (per tech)", "$10.00/mo ($120/yr)", "$30.00/mo ($360/yr)", "$50.00/mo ($600/yr)", "$100.00/mo ($1,200/yr)"],
+          ["ISL Online Standard Cloud (per tech)", "$34.90/mo ($418.80/yr)", "$104.70/mo ($1,256.40/yr)", "$174.50/mo ($2,094.00/yr)", "$349.00/mo ($4,188.00/yr)"],
+          ["Parsec Teams (all employees, ann.)", "$300.00/mo ($3,600/yr) [1t: $30]", "$1,500.00/mo ($18,000/yr) [3t: $90]", "$3,000.00/mo ($36,000/yr) [5t: $150]", "$7,500.00/mo ($90,000/yr) [10t: $300]"],
+          ["RemotePC (flat computer band, ann.)", "$18.72/mo ($224.64/yr) [Team 50]", "$18.72/mo ($224.64/yr) [Team 50]", "$37.47/mo ($449.64/yr) [Ent 100]", "Exceeds 100-cap (verify quote; 3×Ent=$112.41)"],
+          ["RustDesk Pro (self-hosted, ann.)", "$23.88/mo ($286.56/yr) [Ind: $11.88]", "$23.88/mo ($286.56/yr)", "$23.88/mo ($286.56/yr)", "$41.88/mo ($502.56/yr) w/ +150 dev overage"],
+          ["Termius Team (per tech seat, ann.)", "$20.00/mo ($240/yr) [Pro: $10]", "$60.00/mo ($720/yr)", "$100.00/mo ($1,200/yr)", "$200.00/mo ($2,400/yr)"],
+          ["Screenleap Basic (flat entry tier)", "$15.00/mo ($180/yr)", "$15.00/mo ($180/yr)*", "$15.00/mo ($180/yr)*", "$15.00/mo ($180/yr)*"],
+          ["Royal TS Individual (per tech, $79/yr)", "$6.58/mo ($78.96 eq. / $79 inv.)", "$19.74/mo ($236.88 eq. / $237 inv.)", "$32.90/mo ($394.80 eq. / $395 inv.)", "$65.80/mo ($789.60 eq. / $790 inv.)"],
+          ["SecureCRT (perpetual new license)", "$119.00 one-time", "$357.00 one-time", "$595.00 one-time", "$1,190.00 one-time"]
+        ]
+      }
+    },
+    {
+      "heading": "Desk-by-Desk Worked Arithmetic & Billing Cycle Spreads",
+      "paragraphs": [
+        "Walk through each desk profile below before locking a contract. Footnote asterisk (*) on Screenleap indicates that the published $15/mo Basic plan is a lightweight browser screen-sharing tier — confirm concurrent presenter and control limits on Screenleap's pricing page before assuming it replaces multi-tech helpdesk queues."
+      ],
+      "bullets": [
+        "Solo IT (1 tech, 25 endpoints, 10 employees): A solo admin supporting 25 office machines pays $120/yr on Zoho Assist Standard, $142.56/yr on RustDesk Pro Individual ($11.88/mo), $224.64/yr on RemotePC Team annual ($299.52/yr monthly, a $74.88/yr penalty), or $360/yr on ScreenConnect One ($30/mo single license) versus $564/yr on ScreenConnect Standard ($47/mo). ISL Online Starter Cloud ($16.90/mo = $202.80/yr) caps at 10 devices, so 25 devices require Standard Cloud ($418.80/yr). For employee remote access, Splashtop Solo ($72/yr) or Remote Access Pro for 10 users ($990/yr) changes the budget nearly 14×.",
+        "3-Tech Helpdesk (3 techs, 50 endpoints, 50 employees): This size hits RemotePC Team's 50-computer ceiling cleanly at $18.72/mo annual ($224.64/yr) vs $24.96/mo monthly ($299.52/yr). RustDesk Pro Basic ($23.88/mo, $286.56/yr) covers up to 10 login users and 100 devices — leaving 2× device headroom. Among SaaS concurrent helpdesks, Zoho Assist Standard is $360/yr, ISL Online Standard is $1,256.40/yr, and ScreenConnect Standard is $1,692/yr. Parsec Teams for all 50 employees costs $18,000/yr annual vs $21,000/yr monthly (a $3,000/yr month-to-month surcharge).",
+        "5-Tech Helpdesk (5 techs, 100 endpoints, 100 employees): At 100 computers, RemotePC shifts from Team to Enterprise ($37.47/mo annual = $449.64/yr, or $49.96/mo monthly = $599.52/yr — a $149.88/yr spread). RustDesk Pro Basic hits its exact 100-device inclusion ceiling at $23.88/mo ($286.56/yr) plus self-hosting infrastructure. Zoho Assist Standard costs $600/yr, ISL Online Standard costs $2,094/yr, and ScreenConnect Standard costs $2,820/yr. If all 100 staff stream creative/engineering desktops on Parsec Teams, annual commitment ($36,000/yr) saves $6,000/yr over monthly billing ($42,000/yr).",
+        "10-Tech / 250-Endpoint Desk (10 techs, 250 endpoints, 250 employees): SaaS helpdesk seats scale strictly linearly with technicians: Zoho Assist Standard reaches $1,200/yr, ISL Online Standard reaches $4,188/yr, and ScreenConnect Standard reaches $5,640/yr (Premium at $57/tech/mo would be $6,840/yr). RustDesk Pro uses all 10 included login users and adds 150 extra devices: $23.88 + (150 × $0.12) = $41.88/mo ($502.56/yr) plus VPS, relay bandwidth, backup, and update labor. Splashtop Pro licensed to all 250 employees costs $24,750/yr — 4.4× ScreenConnect Standard for 10 technicians — demonstrating why employee-access and IT-support seats belong in separate budget lines."
+      ]
+    },
+    {
+      "heading": "SSH & Connection Managers: 1-Year vs 3-Year License Math",
+      "paragraphs": [
+        "IT teams frequently lump SSH clients and RDP connection managers into the remote-support budget. Their economics differ sharply because VanDyke SecureCRT still publishes a perpetual license ($119 one-time per new user from FleetCormorant's catalog note), whereas Termius bills a recurring cloud seat subscription and Royal TS sells an annual individual license ($79/year, or $6.58/mo equivalent) plus a flat single-site license ($1,349/year).",
+        "On Royal TS, the break-even point between individual licenses ($79/yr) and the single-site license ($1,349/yr) is $1,349 ÷ $79 = 17.08 users — so teams of 18+ users save immediately by switching to the site license. Over a 3-year horizon (excluding optional vendor upgrade/maintenance renewals on SecureCRT, which buyers should verify on VanDyke's pricing page), perpetual licensing delivers major savings for stable engineering teams."
+      ],
+      "table": {
+        "headers": [
+          "Team Size",
+          "SecureCRT (Perpetual 1×)",
+          "Royal TS (1-Yr / 3-Yr)",
+          "Termius Pro ($10/mo, 1-Yr / 3-Yr)",
+          "Termius Team ($20/mo, 1-Yr / 3-Yr)"
+        ],
+        "rows": [
+          ["1 engineer", "$119.00 one-time", "$79.00 / $237.00", "$120.00 / $360.00", "$240.00 / $720.00"],
+          ["3 engineers", "$357.00 one-time", "$237.00 / $711.00", "$360.00 / $1,080.00", "$720.00 / $2,160.00"],
+          ["5 engineers", "$595.00 one-time", "$395.00 / $1,185.00", "$600.00 / $1,800.00", "$1,200.00 / $3,600.00"],
+          ["10 engineers", "$1,190.00 one-time", "$790.00 / $2,370.00", "$1,200.00 / $3,600.00", "$2,400.00 / $7,200.00"]
+        ]
+      }
+    },
+    {
+      "heading": "Self-Hosted Commercial vs Managed SaaS: Hidden Costs & Real Constraints",
+      "paragraphs": [
+        "Sticker price never equals total cost of ownership for self-hosted remote desktop software. RustDesk Pro looks unbeatable at $23.88/mo (10 users, 100 devices) and $41.88/mo (10 users, 250 devices), yet teams must budget separately for relay server hosting, outbound video bandwidth, TLS certificates, SSO integration time, backups, and patching labor.",
+        "If an internal engineer spends just 3 hours per month maintaining a self-hosted relay server at an illustrative internal cost of $60/hr ($180/mo), RustDesk Pro's loaded cost at 100 devices rises from $23.88/mo to $203.88/mo — higher than Zoho Assist Standard ($50/mo for 5 techs) and ISL Online Standard ($174.50/mo for 5 techs). Conversely, teams that already operate Linux infrastructure or require self-hosted data residency get substantial long-term savings, especially above 10 technicians."
+      ],
+      "bullets": [
+        "RustDesk Pro overage verification: Extra login users add $1.20/mo each and extra managed devices add $0.12/mo each above the Basic Self-Hosting Pro allowance (10 users / 100 devices). Confirm whether SSO and web console features match your operational needs.",
+        "RemotePC band limits: Published catalog bands stop at Team (50 computers) and Enterprise (100 computers). Do not extrapolate beyond 100 computers without confirming multi-pack or custom enterprise pricing directly with RemotePC.",
+        "Screenleap scope caution: The $15/mo Basic plan (and $31/mo Pro, or free 40 min/day tier) suits browser-based ad-hoc screen sharing and light control, not high-volume unattended endpoint fleets.",
+        "Splashtop & Parsec tier upgrades: Color-accurate or high-refresh remote editing often forces upgrades from Splashtop Remote Access Pro ($99/user/yr) to Performance ($149/user/yr), or from Parsec Teams ($30/user/mo annual) to Enterprise ($45/user/mo annual).",
+        "Free entry tiers for small pilots: Zoho Assist offers a free unattended tier, Termius offers a free Starter tier, and Screenleap offers 40 free minutes/day — run a pilot before committing annual spend."
+      ]
+    },
+    {
+      "heading": "Quick Selection Guide by Support Scenario",
+      "paragraphs": [
+        "Align tool architecture with the exact job your team needs done before optimizing for the lowest monthly invoice."
+      ],
+      "bullets": [
+        "Lowest-cost SaaS helpdesk (1–10 techs): Zoho Assist Standard ($10/tech/mo annual; free unattended entry tier; upgrade to Professional $15 or Enterprise $24 only if required).",
+        "Dedicated concurrent IT helpdesk with mature session workflows: ConnectWise ScreenConnect (One $30/mo single license; Standard $47/concurrent tech/mo; Premium $57/mo) or ISL Online Standard Cloud ($34.90/concurrent user/mo, also offering self-hosted options).",
+        "Always-on SMB office PC access under 100 machines: RemotePC Team ($18.72/mo annual for 50 PCs) or Enterprise ($37.47/mo annual for 100 PCs), paying attention to the $6.24–$12.49/mo annual discount.",
+        "Self-hosted team remote support with SSO and audit logs: RustDesk Pro Basic ($23.88/mo annual for 10 users / 100 devices; +$0.12/extra device, +$1.20/extra user) when you already maintain Linux VMs.",
+        "Low-latency creative, CAD, or engineering workstation streaming: Parsec for Teams ($30/user/mo annual) or Splashtop Performance ($13/user/mo annual / $149/yr) licensed specifically for power users.",
+        "Multi-protocol SSH/RDP/VNC administration: Royal TS ($79/yr per user, or $1,349/yr single-site at 18+ users), VanDyke SecureCRT ($119 one-time perpetual per user), or Termius Team ($20/seat/mo annual) when cross-device encrypted vault sync justifies the recurring fee."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does Splashtop look more expensive than ScreenConnect in a 100-employee budget?",
+      "a": "Because they count different people. Splashtop Remote Access Pro ($8.25/user/mo = $99/user/yr) is modeled here on all 100 employees needing remote access ($9,900/yr). ScreenConnect Standard ($47/concurrent tech/mo) scales only with IT support technicians ($2,820/yr for 5 techs). If only your 5 technicians need Splashtop Pro seats, 5 × $99/yr equals just $495/yr — verify whether your use case is employee work-from-home access or technician-led support."
+    },
+    {
+      "q": "What is the cheapest verified option for a solo IT administrator supporting 25 computers?",
+      "a": "For general remote desktop support, Zoho Assist Standard costs $10/tech/mo ($120/yr) and also includes a free unattended entry tier. RustDesk Pro Individual costs $11.88/mo ($142.56/yr) plus self-hosting costs, RemotePC Team costs $18.72/mo annual ($224.64/yr) for up to 50 computers, and ScreenConnect One (single license) costs $30/mo ($360/yr). For SSH/RDP connection management only, Royal TS is $79/yr ($6.58/mo eq.)."
+    },
+    {
+      "q": "How much does RustDesk Pro actually cost for 10 login users and 250 devices?",
+      "a": "Basic Self-Hosting Pro is $23.88/mo billed annually ($286.56/yr) and includes 10 login users and 100 devices. Adding 150 extra devices at the published $0.12/device/mo overage adds $18.00/mo ($216.00/yr), bringing software licensing to $41.88/mo ($502.56/yr). Remember to add relay VPS hosting, bandwidth, backups, and server maintenance time separately."
+    },
+    {
+      "q": "Can RemotePC cover 250 computers for $37.47/month?",
+      "a": "No — do not budget that way. $37.47/mo annual ($49.96/mo monthly) is RemotePC's published Enterprise cap covering 100 computers. Because the catalog rate card stops at 100 computers, a 250-computer fleet must confirm multi-pack or custom enterprise pricing directly with RemotePC (three Enterprise packs would mathematically equal $112.41/mo annual only if stacking is permitted)."
+    },
+    {
+      "q": "When does Royal TS's single-site license beat individual user licenses?",
+      "a": "Royal TS Desktop Individual is $79/year per user, while the single-site license is $1,349/year. Dividing $1,349 by $79 gives 17.08 users. Up to 17 users, individual licenses cost less ($1,343/yr at 17 users); starting at 18 users ($1,422/yr individually), the single-site license saves money."
+    },
+    {
+      "q": "How does VanDyke SecureCRT perpetual licensing compare to Termius Team over 3 years?",
+      "a": "SecureCRT's published new perpetual license starts at $119 one-time per user ($1,190 for 10 users). Termius Team at $20/seat/mo billed annually costs $2,400/yr ($7,200 over 3 years for 10 users) — roughly 6× SecureCRT's initial purchase price before considering whether you pay optional SecureCRT maintenance renewals or rely on Termius's hosted encrypted team vault sync."
+    },
+    {
+      "q": "How much do teams save by committing annually instead of monthly on Parsec and RemotePC?",
+      "a": "On Parsec for Teams, annual billing ($30/user/mo) saves $5/user/mo ($60/user/yr) vs monthly ($35/user/mo) — saving $3,000/yr for 50 users or $6,000/yr for 100 users. On RemotePC Team (50 computers), annual billing ($18.72/mo) saves $6.24/mo ($74.88/yr) vs $24.96/mo. On RemotePC Enterprise (100 computers), annual billing ($37.47/mo) saves $12.49/mo ($149.88/yr) vs $49.96/mo."
+    }
+  ],
+  "sources": [
+    { "label": "Splashtop Official Pricing", "url": "https://www.splashtop.com/pricing" },
+    { "label": "ConnectWise ScreenConnect Pricing", "url": "https://www.screenconnect.com/pricing" },
+    { "label": "Zoho Assist Pricing", "url": "https://www.zoho.com/assist/pricing.html" },
+    { "label": "ISL Online Pricing", "url": "https://www.islonline.com/us/en/pricing/" },
+    { "label": "Parsec for Teams Pricing", "url": "https://parsec.app/pricing" },
+    { "label": "RemotePC Pricing", "url": "https://www.remotepc.com/pricing.htm" },
+    { "label": "RustDesk Pro Pricing", "url": "https://rustdesk.com/pricing/" },
+    { "label": "Termius Pricing", "url": "https://termius.com/pricing" },
+    { "label": "Screenleap Pricing", "url": "https://www.screenleap.com/pricing" },
+    { "label": "Royal TS Store & Pricing", "url": "https://my.royalapps.com/shop/products" },
+    { "label": "VanDyke SecureCRT Pricing", "url": "https://www.vandyke.com/pricing/index.html" }
+  ]
+}
